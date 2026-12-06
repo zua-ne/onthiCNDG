@@ -1,0 +1,4807 @@
+{
+ "topics": [
+  {
+   "id": "1.1",
+   "ch": 1,
+   "name": "Khái niệm đánh giá người học và năng lực"
+  },
+  {
+   "id": "1.2",
+   "ch": 1,
+   "name": "Đo lường – Trắc nghiệm – Kiểm tra đánh giá – Đánh giá"
+  },
+  {
+   "id": "1.3",
+   "ch": 1,
+   "name": "Các loại thang đo"
+  },
+  {
+   "id": "1.4",
+   "ch": 1,
+   "name": "Mục đích, chức năng và các loại hình đánh giá"
+  },
+  {
+   "id": "1.5",
+   "ch": 1,
+   "name": "Nguyên tắc kiểm tra đánh giá"
+  },
+  {
+   "id": "1.6",
+   "ch": 1,
+   "name": "Độ tin cậy (Reliability)"
+  },
+  {
+   "id": "1.7",
+   "ch": 1,
+   "name": "Độ giá trị (Validity) và mối quan hệ với độ tin cậy"
+  },
+  {
+   "id": "1.8",
+   "ch": 1,
+   "name": "Các khung tham chiếu"
+  },
+  {
+   "id": "1.9",
+   "ch": 1,
+   "name": "Công nghệ trong giáo dục và đánh giá lớp học"
+  },
+  {
+   "id": "1.10",
+   "ch": 1,
+   "name": "Tổng hợp – phân tích nâng cao"
+  },
+  {
+   "id": "2.1",
+   "ch": 2,
+   "name": "Nguyên lý hoạt động và sự cần thiết của ngân hàng đề thi"
+  },
+  {
+   "id": "2.2",
+   "ch": 2,
+   "name": "Quy trình xây dựng ngân hàng đề thi"
+  },
+  {
+   "id": "2.3",
+   "ch": 2,
+   "name": "Các loại câu hỏi trắc nghiệm"
+  },
+  {
+   "id": "2.4",
+   "ch": 2,
+   "name": "Lý thuyết khảo thí cổ điển (CTT), phân tích và chuẩn hóa câu hỏi"
+  },
+  {
+   "id": "2.5",
+   "ch": 2,
+   "name": "Xây dựng và quản lý ngân hàng câu hỏi trên nền tảng công nghệ"
+  }
+ ],
+ "mcq": [
+  {
+   "id": "C1-Q01",
+   "ch": 1,
+   "topic": "1.1",
+   "no": 1,
+   "label": "Câu 1",
+   "level": "NB",
+   "stem": "Theo đề cương, đánh giá người học là quá trình nào sau đây?",
+   "opts": [
+    "Chỉ chấm điểm bài kiểm tra cuối kỳ để xếp loại.",
+    "Thu thập thông tin định tính và định lượng về người học, từ đó đưa ra nhận định, phán xét và quyết định nhằm phục vụ sự tiến bộ của người học.",
+    "So sánh người học với nhau để loại bỏ những em có kết quả thấp.",
+    "Quan sát thái độ của người học trong giờ học."
+   ],
+   "key": "B",
+   "src": "doc",
+   "exp": "Đánh giá người học là quá trình thu thập thông tin định tính và định lượng, rồi nhận định, phán xét, quyết định để phục vụ sự tiến bộ của người học. A sai vì quá hẹp (chỉ điểm cuối kỳ); C sai vì mục đích là phát triển, không phải loại bỏ; D chỉ là một phần của thông tin cần thu thập."
+  },
+  {
+   "id": "C1-Q02",
+   "ch": 1,
+   "topic": "1.1",
+   "no": 2,
+   "label": "Câu 2",
+   "level": "NB",
+   "stem": "Năng lực người học được hiểu là:",
+   "opts": [
+    "Tập hợp toàn bộ kiến thức mà người học đã ghi nhớ.",
+    "Năng khiếu bẩm sinh của mỗi người học.",
+    "Khả năng huy động và kết hợp hiệu quả kiến thức, kỹ năng, thái độ cùng các yếu tố cá nhân để thực hiện nhiệm vụ trong một bối cảnh cụ thể.",
+    "Điểm số người học đạt được trong các bài kiểm tra."
+   ],
+   "key": "C",
+   "src": "doc",
+   "exp": "Năng lực là khả năng huy động và kết hợp kiến thức, kỹ năng, thái độ cùng yếu tố cá nhân để thực hiện thành công nhiệm vụ trong bối cảnh cụ thể. A chỉ nói kiến thức; B sai vì năng lực không chỉ là bẩm sinh; D nhầm biểu hiện với bản chất."
+  },
+  {
+   "id": "C1-Q03",
+   "ch": 1,
+   "topic": "1.1",
+   "no": 3,
+   "label": "Câu 3",
+   "level": "NB",
+   "stem": "Mô hình KSA gồm những thành phần nào?",
+   "opts": [
+    "Kiến thức, kỹ năng, thái độ.",
+    "Kiến thức, kỹ năng, động cơ.",
+    "Kiến thức, giá trị, động cơ.",
+    "Kỹ năng, thái độ, niềm tin."
+   ],
+   "key": "A",
+   "src": "doc",
+   "exp": "KSA = Knowledge (kiến thức), Skills (kỹ năng), Attitude (thái độ). “Động cơ” và “giá trị” thuộc các thành phần mở rộng của năng lực, không nằm trong mô hình KSA."
+  },
+  {
+   "id": "C1-Q04",
+   "ch": 1,
+   "topic": "1.1",
+   "no": 4,
+   "label": "Câu 4",
+   "level": "TH",
+   "stem": "Vì sao nói năng lực không đồng nhất với việc “biết nhiều kiến thức”?",
+   "opts": [
+    "Vì năng lực chỉ bao gồm kỹ năng.",
+    "Vì năng lực là bẩm sinh, không thể rèn luyện.",
+    "Vì kiến thức không có vai trò gì trong năng lực.",
+    "Vì bản chất năng lực là sự kết hợp nhiều thành phần (kiến thức, kỹ năng, thái độ…), biểu hiện ở khả năng vận dụng vào thực tiễn để tạo ra sản phẩm."
+   ],
+   "key": "D",
+   "src": "doc",
+   "exp": "Bản chất của năng lực là sự kết hợp các thành phần và biểu hiện ở khả năng vận dụng vào hoạt động thực tiễn, tạo ra sản phẩm; vì vậy chỉ biết nhiều kiến thức chưa đủ."
+  },
+  {
+   "id": "C1-Q05",
+   "ch": 1,
+   "topic": "1.2",
+   "no": 5,
+   "label": "Câu 5",
+   "level": "NB",
+   "stem": "Hoạt động định lượng một đối tượng bằng cách gán giá trị số hoặc nhận định dựa trên một tập quy tắc xác định được gọi là:",
+   "opts": [
+    "Đo lường (Measurement).",
+    "Đánh giá/Định giá trị (Evaluation).",
+    "Kiểm tra đánh giá (Assessment).",
+    "Quan sát."
+   ],
+   "key": "A",
+   "src": "doc",
+   "exp": "Đó là định nghĩa của đo lường (Measurement): lượng hóa bằng cách gán giá trị số theo quy tắc xác định. Evaluation thiên về nhận định giá trị; Assessment thiên về thu thập và diễn giải thông tin."
+  },
+  {
+   "id": "C1-Q06",
+   "ch": 1,
+   "topic": "1.2",
+   "no": 6,
+   "label": "Câu 6",
+   "level": "NB",
+   "stem": "Trắc nghiệm (Testing) khác với quan sát, phỏng vấn chủ yếu ở điểm nào?",
+   "opts": [
+    "Chỉ thu được thông tin định tính.",
+    "Không chuyển thông tin thành con số.",
+    "Mức độ kiểm soát trong quá trình thu thập thông tin.",
+    "Không cần sử dụng công cụ."
+   ],
+   "key": "C",
+   "src": "doc",
+   "exp": "Trắc nghiệm khác quan sát, phỏng vấn chủ yếu ở mức độ kiểm soát trong quá trình thu thập thông tin; trắc nghiệm dùng kỹ thuật có hệ thống và chuyển thông tin thành số/điểm."
+  },
+  {
+   "id": "C1-Q07",
+   "ch": 1,
+   "topic": "1.2",
+   "no": 7,
+   "label": "Câu 7",
+   "level": "NB",
+   "stem": "Trong ba thuật ngữ Testing, Measurement và Assessment, thuật ngữ có phạm vi rộng nhất là:",
+   "opts": [
+    "Testing.",
+    "Assessment.",
+    "Measurement.",
+    "Cả ba có phạm vi như nhau."
+   ],
+   "key": "B",
+   "src": "doc",
+   "exp": "Assessment có phạm vi rộng hơn đo lường và trắc nghiệm, vì có thể dùng cả công cụ trắc nghiệm lẫn không phải trắc nghiệm, thu thập cả thông tin định tính và định lượng."
+  },
+  {
+   "id": "C1-Q08",
+   "ch": 1,
+   "topic": "1.2",
+   "no": 8,
+   "label": "Câu 8",
+   "level": "TH",
+   "stem": "Phát biểu nào đúng về sự khác nhau giữa Measurement và Evaluation?",
+   "opts": [
+    "Cả hai đều bắt buộc phải đưa ra nhận định về giá trị của đối tượng.",
+    "Measurement đưa ra kết luận, còn Evaluation chỉ cho ra con số.",
+    "Evaluation chỉ dùng công cụ trắc nghiệm, Measurement thì không.",
+    "Measurement lượng hóa (số liệu, điểm số) và tự nó không gồm nhận định về giá trị; Evaluation đưa ra nhận định giá trị dựa trên thông tin thu được từ đo lường và kiểm tra đánh giá."
+   ],
+   "key": "D",
+   "src": "doc",
+   "exp": "Đo lường chỉ lượng hóa, tự nó không bao gồm nhận định về giá trị; Evaluation mới đưa ra nhận định giá trị dựa trên thông tin từ đo lường và kiểm tra đánh giá. Các phương án A, B, C đảo ngược hoặc gán sai bản chất."
+  },
+  {
+   "id": "C1-Q09",
+   "ch": 1,
+   "topic": "1.2",
+   "no": 9,
+   "label": "Câu 9",
+   "level": "TH",
+   "stem": "Mối quan hệ nào phù hợp với sơ đồ trong slide?",
+   "opts": [
+    "Testing thuộc Measurement, Measurement thuộc Assessment; kết quả Assessment là cơ sở để Evaluation.",
+    "Assessment thuộc Measurement, Measurement thuộc Testing; Evaluation là cơ sở để Assessment.",
+    "Evaluation thuộc Assessment, Assessment thuộc Testing.",
+    "Measurement thuộc Testing, Testing thuộc Evaluation."
+   ],
+   "key": "A",
+   "src": "doc",
+   "exp": "Theo sơ đồ slide: Testing thuộc Measurement, Measurement thuộc Assessment; kết quả kiểm tra đánh giá là cơ sở để định giá trị (Evaluation)."
+  },
+  {
+   "id": "C1-Q10",
+   "ch": 1,
+   "topic": "1.2",
+   "no": 10,
+   "label": "Câu 10",
+   "level": "VD",
+   "stem": "Giáo viên cho học sinh làm bài kiểm tra Toán 25 câu. Học sinh A trả lời đúng 18/25 câu. Giáo viên nhận thấy cả 7 câu sai đều thuộc dạng bài về phân số. Việc giáo viên “nhận thấy 7 câu sai đều thuộc dạng phân số” ứng với hoạt động nào?",
+   "opts": [
+    "Testing.",
+    "Measurement.",
+    "Assessment.",
+    "Evaluation."
+   ],
+   "key": "C",
+   "src": "doc",
+   "exp": "Phát hiện các câu sai cùng một dạng là thu thập và diễn giải ý nghĩa của thông tin, tức Assessment. Testing là việc cho làm bài; Measurement là ghi nhận 18/25; Evaluation là kết luận cuối cùng."
+  },
+  {
+   "id": "C1-Q11",
+   "ch": 1,
+   "topic": "1.2",
+   "no": 11,
+   "label": "Câu 11",
+   "level": "VD",
+   "stem": "Trong tình huống ở Câu 10, các bước: (1) Cho làm bài 25 câu; (2) Ghi nhận đúng 18/25; (3) Phát hiện 7 câu sai cùng dạng phân số; (4) Kết luận “chưa đạt yêu cầu về phân số, cần bổ sung”. Thứ tự tương ứng đúng của bốn hoạt động là:",
+   "opts": [
+    "Measurement – Testing – Assessment – Evaluation.",
+    "Testing – Assessment – Measurement – Evaluation.",
+    "Testing – Measurement – Evaluation – Assessment.",
+    "Testing – Measurement – Assessment – Evaluation."
+   ],
+   "key": "D",
+   "src": "doc",
+   "exp": "(1) Cho làm bài là Testing; (2) ghi 18/25 là Measurement; (3) phát hiện lỗi cùng dạng là Assessment; (4) kết luận chưa đạt, cần bổ sung là Evaluation. Thứ tự này khớp ví dụ 20 câu tiếng Anh trong vở ghi.",
+   "ctx": "C1-Q10"
+  },
+  {
+   "id": "C1-Q12",
+   "ch": 1,
+   "topic": "1.3",
+   "no": 12,
+   "label": "Câu 12",
+   "level": "NB",
+   "stem": "Thang đo nào có thứ tự hơn kém, ví dụ xếp loại giỏi, khá, trung bình?",
+   "opts": [
+    "Định danh.",
+    "Định hạng.",
+    "Định khoảng.",
+    "Tỷ lệ."
+   ],
+   "key": "B",
+   "src": "doc",
+   "exp": "Thang định hạng (ordinal) có thứ tự hơn kém nhưng khoảng cách giữa các bậc không xác định; ví dụ giỏi, khá, trung bình."
+  },
+  {
+   "id": "C1-Q13",
+   "ch": 1,
+   "topic": "1.3",
+   "no": 13,
+   "label": "Câu 13",
+   "level": "TH",
+   "stem": "Thang đo có khoảng cách giữa các giá trị có ý nghĩa nhưng KHÔNG có điểm 0 tuyệt đối là:",
+   "opts": [
+    "Định khoảng (ví dụ nhiệt độ Celsius).",
+    "Tỷ lệ (ví dụ chiều cao).",
+    "Định hạng (ví dụ xếp loại học lực).",
+    "Định danh (ví dụ mã sinh viên)."
+   ],
+   "key": "A",
+   "src": "doc",
+   "exp": "Thang định khoảng có khoảng cách có ý nghĩa nhưng không có 0 tuyệt đối (nhiệt độ Celsius: 0°C không có nghĩa là “không có nhiệt”). Thang tỷ lệ mới có 0 tuyệt đối."
+  },
+  {
+   "id": "C1-Q14",
+   "ch": 1,
+   "topic": "1.3",
+   "no": 14,
+   "label": "Câu 14",
+   "level": "VD",
+   "stem": "Giáo viên muốn tóm tắt kết quả xếp loại học lực (giỏi, khá, trung bình, yếu) của 40 học sinh. Cách thống kê nào phù hợp?",
+   "opts": [
+    "Tính trung bình cộng vì mọi dữ liệu đều tính trung bình được.",
+    "Tính độ lệch chuẩn của các mức xếp loại.",
+    "Dùng tần suất, số trội, trung vị; không nên tính trung bình vì khoảng cách giữa các mức xếp loại không có ý nghĩa.",
+    "Không thể thống kê vì dữ liệu là chữ."
+   ],
+   "key": "C",
+   "src": "doc",
+   "exp": "Xếp loại học lực là thang định hạng, phù hợp với tần suất, số trội, trung vị, tứ phân vị. Không tính trung bình hay độ lệch chuẩn vì khoảng cách giữa các mức không có ý nghĩa."
+  },
+  {
+   "id": "C1-Q15",
+   "ch": 1,
+   "topic": "1.3",
+   "no": 15,
+   "label": "Câu 15",
+   "level": "VD",
+   "stem": "Nhận định “học sinh X học 4 giờ, gấp đôi học sinh Y học 2 giờ” là phép so sánh tỷ lệ hợp lý, vì thời gian học thuộc thang đo nào và vì sao?",
+   "opts": [
+    "Định khoảng, vì có khoảng cách bằng nhau.",
+    "Tỷ lệ, vì có điểm 0 tuyệt đối nên so sánh tỷ lệ có ý nghĩa.",
+    "Định hạng, vì có thứ tự hơn kém.",
+    "Định danh, vì chỉ dùng để phân loại."
+   ],
+   "key": "B",
+   "src": "doc",
+   "exp": "Thời gian học là thang tỷ lệ: có 0 tuyệt đối (0 giờ là không học), nên các phép so sánh tỷ lệ như “gấp đôi” có ý nghĩa. Thang định khoảng không cho phép kết luận “gấp đôi”."
+  },
+  {
+   "id": "C1-Q16",
+   "ch": 1,
+   "topic": "1.4",
+   "no": 16,
+   "label": "Câu 16",
+   "level": "NB",
+   "stem": "Đâu KHÔNG thuộc bốn chức năng cơ bản của kiểm tra đánh giá?",
+   "opts": [
+    "Định hướng.",
+    "Tạo động lực.",
+    "Cải tiến, dự báo.",
+    "Trừng phạt người học."
+   ],
+   "key": "D",
+   "src": "doc",
+   "exp": "Bốn chức năng cơ bản là định hướng, tạo động lực, phân loại – sàng lọc, cải tiến – dự báo. “Trừng phạt” không phải chức năng của kiểm tra đánh giá."
+  },
+  {
+   "id": "C1-Q17",
+   "ch": 1,
+   "topic": "1.4",
+   "no": 17,
+   "label": "Câu 17",
+   "level": "TH",
+   "stem": "Giáo viên nhận xét, ghi nhận sự tiến bộ trong bài viết để khuyến khích học sinh cố gắng hơn. Hành động này thể hiện chức năng nào?",
+   "opts": [
+    "Tạo động lực.",
+    "Phân loại, sàng lọc.",
+    "Định hướng.",
+    "Dự báo."
+   ],
+   "key": "A",
+   "src": "doc",
+   "exp": "Khuyến khích người học cố gắng, tiến bộ là chức năng tạo động lực."
+  },
+  {
+   "id": "C1-Q18",
+   "ch": 1,
+   "topic": "1.4",
+   "no": 18,
+   "label": "Câu 18",
+   "level": "NB",
+   "stem": "Đánh giá tổng kết là hình thức tiêu biểu của:",
+   "opts": [
+    "Assessment AS Learning.",
+    "Assessment FOR Learning.",
+    "Assessment OF Learning.",
+    "Đánh giá đầu vào."
+   ],
+   "key": "C",
+   "src": "doc",
+   "exp": "Assessment OF Learning xác định thành tích, mức độ đạt được; hình thức tiêu biểu là đánh giá tổng kết."
+  },
+  {
+   "id": "C1-Q19",
+   "ch": 1,
+   "topic": "1.4",
+   "no": 19,
+   "label": "Câu 19",
+   "level": "NB",
+   "stem": "Tự đánh giá và đánh giá đồng cấp là hình thức tiêu biểu của:",
+   "opts": [
+    "Assessment OF Learning.",
+    "Assessment AS Learning.",
+    "Assessment FOR Learning.",
+    "Evaluation."
+   ],
+   "key": "B",
+   "src": "doc",
+   "exp": "Assessment AS Learning dùng hoạt động đánh giá như phương tiện học tập, rèn luyện tự điều chỉnh; hình thức tiêu biểu là tự đánh giá và đánh giá đồng cấp."
+  },
+  {
+   "id": "C1-Q20",
+   "ch": 1,
+   "topic": "1.4",
+   "no": 20,
+   "label": "Câu 20",
+   "level": "TH",
+   "stem": "Điểm khác biệt cốt lõi giữa Assessment FOR Learning và Assessment OF Learning là:",
+   "opts": [
+    "FOR Learning thu thập, lý giải thông tin để phản hồi và cải thiện dạy học; OF Learning xác định thành tích, mức độ đạt được.",
+    "FOR Learning chỉ thực hiện ở cuối kỳ; OF Learning thực hiện hằng ngày.",
+    "FOR Learning luôn cho điểm số; OF Learning luôn là nhận xét.",
+    "FOR Learning do người học tự thực hiện; OF Learning do nhà trường thực hiện."
+   ],
+   "key": "A",
+   "src": "doc",
+   "exp": "FOR Learning thu thập và lý giải thông tin để phản hồi, cải thiện dạy học (đánh giá chẩn đoán, quá trình); OF Learning xác định kết quả đạt được (đánh giá tổng kết). Các phương án còn lại gán sai thời điểm, hình thức hoặc chủ thể."
+  },
+  {
+   "id": "C1-Q21",
+   "ch": 1,
+   "topic": "1.4",
+   "no": 21,
+   "label": "Câu 21",
+   "level": "VD",
+   "stem": "Cuối tiết học, giáo viên phát phiếu 3 câu hỏi nhanh để biết học sinh chưa hiểu phần nào, từ đó điều chỉnh bài giảng tiết sau. Mục đích đánh giá là:",
+   "opts": [
+    "Assessment OF Learning.",
+    "Assessment AS Learning.",
+    "Assessment FOR Learning.",
+    "Đánh giá đầu vào."
+   ],
+   "key": "C",
+   "src": "doc",
+   "exp": "Thu thập thông tin để điều chỉnh dạy học ngay là đánh giá vì hoạt động học tập (FOR Learning), thường là đánh giá quá trình."
+  },
+  {
+   "id": "C1-Q22",
+   "ch": 1,
+   "topic": "1.4",
+   "no": 22,
+   "label": "Câu 22",
+   "level": "VD",
+   "stem": "Học sinh trao đổi bài viết, chấm bài của bạn theo rubric, sau đó tự chỉnh sửa bài của mình. Hoạt động này gần nhất với mục đích nào?",
+   "opts": [
+    "Assessment OF Learning.",
+    "Assessment AS Learning.",
+    "Assessment FOR Learning (do giáo viên thực hiện).",
+    "Đánh giá đầu vào."
+   ],
+   "key": "B",
+   "src": "doc",
+   "exp": "Học sinh tự chấm chéo theo rubric và tự điều chỉnh bài là đánh giá đồng cấp và tự đánh giá, tiêu biểu của AS Learning."
+  },
+  {
+   "id": "C1-Q23",
+   "ch": 1,
+   "topic": "1.4",
+   "no": 23,
+   "label": "Câu 23",
+   "level": "VD",
+   "stem": "Cuối học kỳ, giáo viên tổ chức thi để xếp loại học lực cho học sinh. Loại hình và mục đích đánh giá phù hợp nhất là:",
+   "opts": [
+    "Đánh giá quá trình – Assessment FOR Learning.",
+    "Đánh giá đầu vào – Assessment AS Learning.",
+    "Đánh giá chẩn đoán – Assessment FOR Learning.",
+    "Đánh giá tổng kết – Assessment OF Learning."
+   ],
+   "key": "D",
+   "src": "doc",
+   "exp": "Thi cuối kỳ để xếp loại là đánh giá tổng kết, thuộc Assessment OF Learning."
+  },
+  {
+   "id": "C1-Q24",
+   "ch": 1,
+   "topic": "1.4",
+   "no": 24,
+   "label": "Câu 24",
+   "level": "NB",
+   "stem": "Đánh giá đầu vào (Placement) nhằm mục đích gì?",
+   "opts": [
+    "Xác định trình độ ban đầu của người học để bố trí hoạt động phù hợp.",
+    "Xác định kết quả đạt được sau một giai đoạn học tập.",
+    "Theo dõi, phản hồi liên tục trong quá trình học.",
+    "Xếp hạng người học khi kết thúc khóa học."
+   ],
+   "key": "A",
+   "src": "doc",
+   "exp": "Đánh giá đầu vào xác định trình độ ban đầu để bố trí hoạt động phù hợp. B là tổng kết; C là quá trình."
+  },
+  {
+   "id": "C1-Q25",
+   "ch": 1,
+   "topic": "1.4",
+   "no": 25,
+   "label": "Câu 25",
+   "level": "VD",
+   "stem": "Đầu năm học, giáo viên cho học sinh làm một bài test để chia các em vào các nhóm trình độ khác nhau. Đây là loại hình đánh giá nào?",
+   "opts": [
+    "Đánh giá tổng kết.",
+    "Đánh giá đầu vào.",
+    "Đánh giá quá trình.",
+    "Đánh giá đồng cấp."
+   ],
+   "key": "B",
+   "src": "doc",
+   "exp": "Chia nhóm trình độ ngay đầu năm là đánh giá đầu vào (placement). Nếu mục đích là phát hiện điểm mạnh, điểm yếu, khó khăn cụ thể thì mới là đánh giá chẩn đoán."
+  },
+  {
+   "id": "C1-Q26",
+   "ch": 1,
+   "topic": "1.4",
+   "no": 26,
+   "label": "Câu 26",
+   "level": "TH",
+   "stem": "Phát biểu nào đúng khi so sánh đánh giá quá trình và đánh giá tổng kết?",
+   "opts": [
+    "Đánh giá quá trình tập trung vào kết quả học tập, đánh giá tổng kết tập trung vào quá trình học tập.",
+    "Đánh giá tổng kết là bộ phận cấu thành hoạt động dạy học, đánh giá quá trình thì tách biệt sau dạy học.",
+    "Đánh giá quá trình là bộ phận cấu thành hoạt động dạy học, thường xuyên điều chỉnh, giáo viên và người học cùng tham gia; đánh giá tổng kết có thể tách biệt sau dạy học.",
+    "Đánh giá tổng kết diễn ra xuyên suốt quá trình dạy học, đánh giá quá trình chỉ diễn ra cuối kỳ."
+   ],
+   "key": "C",
+   "src": "doc",
+   "exp": "Đánh giá quá trình xuyên suốt, là bộ phận cấu thành dạy học, thường xuyên điều chỉnh, giáo viên và người học cùng tham gia; đánh giá tổng kết thường định kỳ sau giai đoạn, có thể tách biệt sau dạy học. A, B, D đều đảo ngược các đặc điểm này."
+  },
+  {
+   "id": "C1-Q27",
+   "ch": 1,
+   "topic": "1.4",
+   "no": 27,
+   "label": "Câu 27",
+   "level": "VDC",
+   "stem": "Một bài kiểm tra 15 phút giữa kỳ là đánh giá quá trình hay đánh giá tổng kết?",
+   "opts": [
+    "Phụ thuộc vào mục đích sử dụng kết quả (để điều chỉnh dạy học hay để xác định kết quả đạt được), không chỉ phụ thuộc thời điểm tổ chức.",
+    "Luôn là đánh giá quá trình vì bài kiểm tra ngắn.",
+    "Luôn là đánh giá tổng kết vì có ghi điểm.",
+    "Luôn là đánh giá tổng kết vì do giáo viên tổ chức."
+   ],
+   "key": "A",
+   "src": "doc",
+   "exp": "Đề cương nhấn mạnh cần xem xét mục đích sử dụng kết quả, không chỉ thời điểm tổ chức. Cùng một bài 15 phút, nếu dùng để phản hồi và điều chỉnh dạy học thì là quá trình; nếu dùng để xác định kết quả đạt được thì gần với tổng kết."
+  },
+  {
+   "id": "C1-Q28",
+   "ch": 1,
+   "topic": "1.5",
+   "no": 28,
+   "label": "Câu 28",
+   "level": "TH",
+   "stem": "Giáo viên chấm cả sản phẩm dự án cuối kỳ và nhật ký quá trình thực hiện của từng nhóm. Cách làm này thể hiện nguyên tắc nào?",
+   "opts": [
+    "Đảm bảo tính công bằng và tin cậy.",
+    "Quan tâm cả kết quả và kinh nghiệm dẫn đến kết quả.",
+    "Đảm bảo tính giá trị.",
+    "Đánh giá chỉ để phân loại, sàng lọc."
+   ],
+   "key": "B",
+   "src": "doc",
+   "exp": "Chấm cả sản phẩm và nhật ký quá trình thể hiện nguyên tắc “quan tâm cả kết quả và kinh nghiệm dẫn đến kết quả”."
+  },
+  {
+   "id": "C1-Q29",
+   "ch": 1,
+   "topic": "1.5",
+   "no": 29,
+   "label": "Câu 29",
+   "level": "VD",
+   "stem": "Hai giáo viên chấm cùng một bài luận, mỗi người chấm theo cảm tính nên cho điểm 4 và 8. Tình huống này chủ yếu vi phạm nguyên tắc nào?",
+   "opts": [
+    "Đánh giá trong bối cảnh thực tiễn.",
+    "Đảm bảo tính toàn diện và linh hoạt.",
+    "Quan tâm cả kết quả và kinh nghiệm dẫn đến kết quả.",
+    "Đảm bảo tính công bằng và tin cậy."
+   ],
+   "key": "D",
+   "src": "doc",
+   "exp": "Chấm cảm tính làm kết quả lệch nhiều giữa người chấm, tức thiếu công bằng và tin cậy (hạn chế thiên vị, sai số, bảo đảm nhất quán)."
+  },
+  {
+   "id": "C1-Q30",
+   "ch": 1,
+   "topic": "1.6",
+   "no": 30,
+   "label": "Câu 30",
+   "level": "NB",
+   "stem": "Độ tin cậy của đánh giá là:",
+   "opts": [
+    "Mức độ đo đúng nội dung hoặc năng lực cần đánh giá.",
+    "Mức độ hấp dẫn của bài kiểm tra đối với người học.",
+    "Mức độ nhất quán của kết quả đánh giá trong những điều kiện đo lường tương đương, hạn chế phụ thuộc vào người thực hiện, thời gian và địa điểm.",
+    "Tốc độ chấm bài và trả kết quả."
+   ],
+   "key": "C",
+   "src": "doc",
+   "exp": "Độ tin cậy là mức độ nhất quán của kết quả trong điều kiện đo tương đương, hạn chế phụ thuộc người thực hiện, thời gian, địa điểm. A là độ giá trị."
+  },
+  {
+   "id": "C1-Q31",
+   "ch": 1,
+   "topic": "1.6",
+   "no": 31,
+   "label": "Câu 31",
+   "level": "NB",
+   "stem": "Câu hỏi cốt lõi của độ giá trị (Validity) là:",
+   "opts": [
+    "Có đo đúng cái cần đo và sử dụng kết quả đúng mục đích không?",
+    "Kết quả đo có nhất quán và ổn định không?",
+    "Bài kiểm tra dài hay ngắn?",
+    "Chi phí tổ chức có thấp không?"
+   ],
+   "key": "A",
+   "src": "doc",
+   "exp": "Độ giá trị hỏi: có đo đúng cái cần đo và sử dụng kết quả đúng mục đích không? B là câu hỏi cốt lõi của độ tin cậy."
+  },
+  {
+   "id": "C1-Q32",
+   "ch": 1,
+   "topic": "1.6",
+   "no": 32,
+   "label": "Câu 32",
+   "level": "TH",
+   "stem": "Cho cùng một nhóm người học làm lại cùng một bài kiểm tra sau một khoảng thời gian rồi so sánh hai kết quả. Đây là cách xác định độ tin cậy nào?",
+   "opts": [
+    "Độ tin cậy nội tại.",
+    "Kiểm tra song song (hệ số tương đương).",
+    "Độ tin cậy giữa những người chấm.",
+    "Kiểm tra lại (hệ số ổn định)."
+   ],
+   "key": "D",
+   "src": "doc",
+   "exp": "Làm lại cùng bài sau một khoảng thời gian là kiểm tra lại, cho hệ số ổn định (Coefficient of Stability), dùng khi đặc tính kỳ vọng không đổi theo thời gian."
+  },
+  {
+   "id": "C1-Q33",
+   "ch": 1,
+   "topic": "1.6",
+   "no": 33,
+   "label": "Câu 33",
+   "level": "TH",
+   "stem": "Cho cùng một nhóm thí sinh làm hai đề khác nhau nhưng được xây dựng từ cùng một bản đặc tả, rồi so sánh kết quả. Đây là hình thức:",
+   "opts": [
+    "Kiểm tra lại (hệ số ổn định).",
+    "Kiểm tra song song (hệ số tương đương).",
+    "Độ tin cậy nội tại.",
+    "Kiểm tra thay thế giữa những người đo."
+   ],
+   "key": "B",
+   "src": "doc",
+   "exp": "Hai đề cùng bản đặc tả, cùng thí sinh làm là kiểm tra song song, cho hệ số tương đương (Coefficient of Equivalence)."
+  },
+  {
+   "id": "C1-Q34",
+   "ch": 1,
+   "topic": "1.6",
+   "no": 34,
+   "label": "Câu 34",
+   "level": "VD",
+   "stem": "Hai giảng viên cùng chấm một bài tự luận rồi so sánh mức độ nhất quán của điểm. Theo cách gọi trong slide, đây là hình thức xác định độ tin cậy nào?",
+   "opts": [
+    "Kiểm tra lại.",
+    "Kiểm tra song song.",
+    "Kiểm tra thay thế (tương đương giữa những người đo khác nhau).",
+    "Độ tin cậy nội tại."
+   ],
+   "key": "C",
+   "src": "doc",
+   "exp": "Hai giảng viên cùng chấm một bài là sự tương đương giữa những người đo khác nhau, slide gọi là “kiểm tra thay thế” (tức độ nhất quán giữa người chấm)."
+  },
+  {
+   "id": "C1-Q35",
+   "ch": 1,
+   "topic": "1.6",
+   "no": 35,
+   "label": "Câu 35",
+   "level": "VD",
+   "stem": "Một bảng khảo sát có 10 câu cùng đo “hứng thú học tập”. Người thiết kế xem các câu này có cho kết quả nhất quán với nhau không. Đây là:",
+   "opts": [
+    "Độ tin cậy nội tại (Internal Consistency).",
+    "Kiểm tra lại.",
+    "Kiểm tra song song.",
+    "Độ tin cậy giữa những người chấm."
+   ],
+   "key": "A",
+   "src": "doc",
+   "exp": "Nhiều câu cùng đo một biến tiềm ẩn (hứng thú học tập) và xem tính nhất quán giữa các câu là độ tin cậy nội tại (Internal Consistency)."
+  },
+  {
+   "id": "C1-Q36",
+   "ch": 1,
+   "topic": "1.6",
+   "no": 36,
+   "label": "Câu 36",
+   "level": "TH",
+   "stem": "Vì sao câu hỏi chỉ có hai lựa chọn (Đúng/Sai) có thể làm giảm độ tin cậy?",
+   "opts": [
+    "Vì rất khó chấm điểm.",
+    "Vì tăng khả năng đoán, may rủi nên kết quả bị nhiễu.",
+    "Vì làm bài kiểm tra quá ngắn gọn.",
+    "Vì không thể dùng trên phần mềm."
+   ],
+   "key": "B",
+   "src": "doc",
+   "exp": "Ít lựa chọn thì xác suất đoán đúng cao, kết quả chịu ảnh hưởng của may rủi nên kém ổn định. Vì vậy đề cương khuyến nghị hạn chế câu hỏi có quá ít lựa chọn."
+  },
+  {
+   "id": "C1-Q37",
+   "ch": 1,
+   "topic": "1.6",
+   "no": 37,
+   "label": "Câu 37",
+   "level": "VD",
+   "stem": "Biện pháp nào phù hợp nhất để nâng cao độ tin cậy của một bài kiểm tra tự luận?",
+   "opts": [
+    "Rút gọn bài chỉ còn 2 câu hỏi.",
+    "Giữ chỉ dẫn làm bài ở mức chung chung.",
+    "Thay toàn bộ bằng câu hỏi Đúng/Sai.",
+    "Xây dựng hướng dẫn chấm và tiêu chí thống nhất, chuẩn hóa điều kiện tổ chức."
+   ],
+   "key": "D",
+   "src": "doc",
+   "exp": "Nâng độ tin cậy cần: hướng dẫn chấm và tiêu chí thống nhất, chỉ dẫn rõ ràng, chuẩn hóa điều kiện tổ chức, độ dài phù hợp. A làm bài quá ngắn; B làm chỉ dẫn mơ hồ; C tăng may rủi."
+  },
+  {
+   "id": "C1-Q38",
+   "ch": 1,
+   "topic": "1.7",
+   "no": 38,
+   "label": "Câu 38",
+   "level": "NB",
+   "stem": "Loại độ giá trị xem xét tỷ lệ, trọng số, độ bao phủ và sự phù hợp của chỉ báo, có thể sử dụng ý kiến chuyên gia là:",
+   "opts": [
+    "Độ giá trị bề mặt.",
+    "Độ giá trị cấu trúc.",
+    "Độ giá trị nội dung.",
+    "Độ tin cậy nội tại."
+   ],
+   "key": "C",
+   "src": "doc",
+   "exp": "Độ giá trị nội dung xem xét tỷ lệ, trọng số, độ bao phủ và sự phù hợp của chỉ báo, có thể dùng ý kiến chuyên gia. Độ giá trị bề mặt chỉ xem công cụ “có vẻ” đo đúng; cấu trúc xem tính hội tụ và phân biệt."
+  },
+  {
+   "id": "C1-Q39",
+   "ch": 1,
+   "topic": "1.7",
+   "no": 39,
+   "label": "Câu 39",
+   "level": "VD",
+   "stem": "Ma trận đề quy định chương 1 chiếm 30% nội dung, nhưng đề kiểm tra chỉ có 1/20 câu về chương này. Vấn đề này ảnh hưởng chủ yếu đến:",
+   "opts": [
+    "Độ giá trị nội dung (độ bao phủ và trọng số bị lệch).",
+    "Độ tin cậy giữa những người chấm.",
+    "Độ tin cậy kiểm tra lại.",
+    "Loại thang đo của bài kiểm tra."
+   ],
+   "key": "A",
+   "src": "doc",
+   "exp": "Chương 1 chiếm 30% nhưng chỉ có 1/20 câu (5%) nghĩa là độ bao phủ và trọng số lệch, ảnh hưởng độ giá trị nội dung."
+  },
+  {
+   "id": "C1-Q40",
+   "ch": 1,
+   "topic": "1.7",
+   "no": 40,
+   "label": "Câu 40",
+   "level": "TH",
+   "stem": "Độ giá trị cấu trúc (Construct Validity) chú trọng xem xét điều gì?",
+   "opts": [
+    "Công cụ có vẻ phù hợp ở bề ngoài hay không.",
+    "Tính hội tụ và phân biệt thông qua thử nghiệm, tham số thống kê.",
+    "Số lượng câu hỏi trong bài kiểm tra.",
+    "Mức độ giống nhau giữa hai lần kiểm tra."
+   ],
+   "key": "B",
+   "src": "doc",
+   "exp": "Độ giá trị cấu trúc xem xét tính hội tụ và phân biệt thông qua thử nghiệm và tham số thống kê."
+  },
+  {
+   "id": "C1-Q41",
+   "ch": 1,
+   "topic": "1.7",
+   "no": 41,
+   "label": "Câu 41",
+   "level": "VD",
+   "stem": "Giáo viên đánh giá năng lực nói tiếng Anh bằng bài trắc nghiệm từ vựng và ngữ pháp. Điểm số ổn định qua nhiều lần nhưng không phản ánh năng lực nói. Nhận định đúng là:",
+   "opts": [
+    "Độ tin cậy thấp, độ giá trị cao.",
+    "Cả độ tin cậy và độ giá trị đều thấp.",
+    "Cả độ tin cậy và độ giá trị đều cao.",
+    "Độ tin cậy có thể cao nhưng độ giá trị thấp, vì công cụ không đo đúng năng lực cần đánh giá."
+   ],
+   "key": "D",
+   "src": "doc",
+   "exp": "Kết quả ổn định cho thấy độ tin cậy có thể cao; nhưng trắc nghiệm từ vựng, ngữ pháp không đo đúng năng lực nói nên độ giá trị thấp. Giải pháp: tổ chức thực hành nói, dùng rubric (phát âm, trôi chảy, từ vựng, ngữ pháp, diễn đạt), thống nhất cách chấm."
+  },
+  {
+   "id": "C1-Q42",
+   "ch": 1,
+   "topic": "1.7",
+   "no": 42,
+   "label": "Câu 42",
+   "level": "TH",
+   "stem": "Mối quan hệ nào giữa độ tin cậy và độ giá trị là đúng?",
+   "opts": [
+    "Độ tin cậy cao thì chắc chắn độ giá trị cao.",
+    "Hai khái niệm hoàn toàn giống nhau.",
+    "Độ tin cậy cao chưa chắc có độ giá trị cao; độ tin cậy là điều kiện cần nhưng chưa đủ.",
+    "Độ giá trị chỉ phụ thuộc vào độ dài bài kiểm tra."
+   ],
+   "key": "C",
+   "src": "doc",
+   "exp": "Độ tin cậy cao chưa chắc độ giá trị cao: tin cậy là điều kiện cần nhưng chưa đủ. Kết quả có thể nhất quán nhưng vẫn không phản ánh đúng nội dung cần đánh giá."
+  },
+  {
+   "id": "C1-Q43",
+   "ch": 1,
+   "topic": "1.7",
+   "no": 43,
+   "label": "Câu 43",
+   "level": "VDC",
+   "stem": "Một công cụ cho kết quả thay đổi ngẫu nhiên, mỗi lần đo một khác. Kết luận hợp lý nhất về độ giá trị của nó là:",
+   "opts": [
+    "Khó có độ giá trị cao, vì độ tin cậy là điều kiện cần của độ giá trị.",
+    "Vẫn có độ giá trị cao nếu mục tiêu đo rõ ràng.",
+    "Độ giá trị hoàn toàn không liên quan đến độ tin cậy.",
+    "Độ giá trị chắc chắn cao vì kết quả thay đổi nhiều."
+   ],
+   "key": "A",
+   "src": "doc",
+   "exp": "Vì độ tin cậy là điều kiện cần, công cụ cho kết quả thay đổi ngẫu nhiên thì khó có độ giá trị cao, dù mục tiêu đo có rõ ràng."
+  },
+  {
+   "id": "C1-Q44",
+   "ch": 1,
+   "topic": "1.7",
+   "no": 44,
+   "label": "Câu 44",
+   "level": "VD",
+   "stem": "Giáo viên dùng điểm bài kiểm tra Toán đầu vào để kết luận về phẩm chất đạo đức của học sinh. Vấn đề chính là gì?",
+   "opts": [
+    "Độ tin cậy kiểm tra lại thấp.",
+    "Diễn giải, sử dụng kết quả sai mục đích nên ảnh hưởng đến độ giá trị.",
+    "Sai lỗi chọn thang đo.",
+    "Thiếu phản hồi tức thời cho học sinh."
+   ],
+   "key": "B",
+   "src": "doc",
+   "exp": "Dùng điểm Toán để kết luận về đạo đức là diễn giải và sử dụng kết quả sai mục đích, một yếu tố ảnh hưởng độ giá trị."
+  },
+  {
+   "id": "C1-Q45",
+   "ch": 1,
+   "topic": "1.8",
+   "no": 45,
+   "label": "Câu 45",
+   "level": "VD",
+   "stem": "Giáo viên kết luận: “Em M đạt yêu cầu vì nằm trong 10% cao nhất của lớp”. Cách diễn giải kết quả này theo khung tham chiếu nào?",
+   "opts": [
+    "Tiêu chí (Criterion-Referenced).",
+    "Phát triển (Growth-Referenced).",
+    "Khả năng (Ability-Referenced).",
+    "Nhóm chuẩn/Định mức (Norm-Referenced)."
+   ],
+   "key": "D",
+   "src": "doc",
+   "exp": "So sánh với vị trí trong nhóm (top 10% của lớp) là khung nhóm chuẩn/định mức (Norm-Referenced)."
+  },
+  {
+   "id": "C1-Q46",
+   "ch": 1,
+   "topic": "1.8",
+   "no": 46,
+   "label": "Câu 46",
+   "level": "VD",
+   "stem": "Điểm viết của một học sinh tăng từ 5 lên 7,5 sau một học kỳ và giáo viên nhận xét về sự tiến bộ này. Giáo viên đang diễn giải kết quả theo khung tham chiếu nào?",
+   "opts": [
+    "Nhóm chuẩn.",
+    "Tiêu chí.",
+    "Phát triển (Growth-Referenced).",
+    "Khả năng."
+   ],
+   "key": "C",
+   "src": "doc",
+   "exp": "Xem xét thay đổi và tiến bộ theo thời gian (5 lên 7,5) là khung phát triển (Growth-Referenced)."
+  },
+  {
+   "id": "C1-Q47",
+   "ch": 1,
+   "topic": "1.9",
+   "no": 47,
+   "label": "Câu 47",
+   "level": "NB",
+   "stem": "Ba lợi ích (3I) của công nghệ trong đánh giá phát triển năng lực là:",
+   "opts": [
+    "Individualization (cá nhân hóa) – Instant (tức thời) – Interest (hứng thú).",
+    "Information – Interaction – Internet.",
+    "Innovation – Integration – Intelligence.",
+    "Individual – Instruction – Improvement."
+   ],
+   "key": "A",
+   "src": "doc",
+   "exp": "3I gồm Individualization (cá nhân hóa), Instant (tức thời), Interest (hứng thú)."
+  },
+  {
+   "id": "C1-Q48",
+   "ch": 1,
+   "topic": "1.9",
+   "no": 48,
+   "label": "Câu 48",
+   "level": "NB",
+   "stem": "Học tập kết hợp (Blended Learning) là hình thức:",
+   "opts": [
+    "Học hoàn toàn trực tuyến, không gặp mặt.",
+    "Kết hợp tương tác trực tiếp trên lớp với ứng dụng công nghệ trong dạy và học (Online Learning kết hợp Face-to-face Learning).",
+    "Chỉ sử dụng video bài giảng.",
+    "Học tại nhà theo tài liệu giấy."
+   ],
+   "key": "B",
+   "src": "doc",
+   "exp": "Blended Learning kết hợp tương tác trực tiếp trên lớp với ứng dụng công nghệ (Online + Face-to-face)."
+  },
+  {
+   "id": "C1-Q49",
+   "ch": 1,
+   "topic": "1.9",
+   "no": 49,
+   "label": "Câu 49",
+   "level": "TH",
+   "stem": "Mục nào sau đây là thách thức (không phải lợi ích) khi sử dụng công nghệ trong đánh giá?",
+   "opts": [
+    "Phản hồi tức thời cho người học.",
+    "Linh hoạt về thời gian và địa điểm.",
+    "Đánh giá được các lĩnh vực kỹ năng rộng hơn bài thi giấy.",
+    "Nguy cơ gian lận kiểm tra, thi cử và chi phí đầu tư cao."
+   ],
+   "key": "D",
+   "src": "doc",
+   "exp": "Nguy cơ gian lận, chi phí đầu tư cao, công nghệ dễ lạc hậu là thách thức. A, B, C đều là ưu điểm."
+  },
+  {
+   "id": "C1-Q50",
+   "ch": 1,
+   "topic": "1.9",
+   "no": 50,
+   "label": "Câu 50",
+   "level": "TH",
+   "stem": "Phát biểu nào đúng về vai trò của công nghệ đối với chất lượng đánh giá?",
+   "opts": [
+    "Chấm tự động thì chắc chắn đảm bảo độ giá trị.",
+    "Công nghệ thay thế hoàn toàn các nguyên tắc đánh giá.",
+    "Công nghệ hỗ trợ tính nhất quán và chính xác, nhưng không tự động đảm bảo độ tin cậy và độ giá trị.",
+    "Công nghệ luôn làm giảm độ tin cậy của bài kiểm tra."
+   ],
+   "key": "C",
+   "src": "doc",
+   "exp": "Đề cương nêu rõ công nghệ hỗ trợ tính nhất quán, chính xác nhưng không tự động đảm bảo độ tin cậy và độ giá trị; công nghệ không phù hợp còn có thể làm giảm khả năng đo đúng mục tiêu."
+  },
+  {
+   "id": "C1-Q51",
+   "ch": 1,
+   "topic": "1.9",
+   "no": 51,
+   "label": "Câu 51",
+   "level": "VD",
+   "stem": "Giáo viên Hóa học muốn đánh giá kỹ năng thực hành thí nghiệm của học sinh. Lựa chọn công nghệ nào phù hợp nhất theo nguyên tắc “căn cứ vào mục tiêu”?",
+   "opts": [
+    "Học sinh nộp video thao tác/mô phỏng thí nghiệm, đánh giá bằng rubric.",
+    "Bài trắc nghiệm online chỉ hỏi định nghĩa.",
+    "Trò chơi ghép từ khóa thuật ngữ.",
+    "Bài kiểm tra từ vựng tiếng Anh online."
+   ],
+   "key": "A",
+   "src": "doc",
+   "exp": "Kỹ năng thực hành cần minh chứng thao tác; video/mô phỏng kèm rubric đo đúng năng lực (căn cứ mục tiêu và độ giá trị). B, C, D chỉ đo kiến thức hoặc nội dung khác."
+  },
+  {
+   "id": "C1-Q52",
+   "ch": 1,
+   "topic": "1.9",
+   "no": 52,
+   "label": "Câu 52",
+   "level": "VD",
+   "stem": "Một lớp có nhiều học sinh thiếu thiết bị, mạng yếu, nhưng giáo viên định tổ chức kiểm tra online cùng một giờ cố định cho cả lớp. Căn cứ nào trong nguyên tắc lựa chọn công nghệ bị bỏ qua nhiều nhất?",
+   "opts": [
+    "Phát triển.",
+    "Công bằng (cơ hội tham gia tương đương) và điều kiện triển khai.",
+    "Độ giá trị.",
+    "Độ tin cậy."
+   ],
+   "key": "B",
+   "src": "doc",
+   "exp": "Học sinh thiếu thiết bị, mạng yếu mà vẫn thi cùng giờ là không bảo đảm cơ hội tham gia tương đương (công bằng) và không phù hợp điều kiện triển khai."
+  },
+  {
+   "id": "C1-Q53",
+   "ch": 1,
+   "topic": "1.9",
+   "no": 53,
+   "label": "Câu 53",
+   "level": "VDC",
+   "stem": "Một trường dùng phần mềm trắc nghiệm tự chấm: điểm rất nhất quán, nhưng đề chủ yếu kiểm tra khả năng ghi nhớ trong khi chuẩn đầu ra yêu cầu phân tích. Nhận định và giải pháp phù hợp nhất là:",
+   "opts": [
+    "Không có vấn đề vì kết quả đã nhất quán.",
+    "Chỉ cần tăng số lượng câu hỏi trắc nghiệm.",
+    "Chỉ cần đầu tư thêm thiết bị.",
+    "Độ tin cậy cao nhưng độ giá trị chưa đủ; cần điều chỉnh loại câu hỏi và kết hợp hình thức khác (tự luận, dự án, rubric) bám chuẩn đầu ra."
+   ],
+   "key": "D",
+   "src": "doc",
+   "exp": "Điểm nhất quán là độ tin cậy cao; nhưng đề chỉ đo ghi nhớ trong khi chuẩn đầu ra là phân tích thì độ giá trị chưa đủ. Cần đa dạng hóa hình thức (tự luận, dự án, rubric) bám chuẩn đầu ra."
+  },
+  {
+   "id": "C1-Q54",
+   "ch": 1,
+   "topic": "1.9",
+   "no": 54,
+   "label": "Câu 54",
+   "level": "NB",
+   "stem": "TPACK là viết tắt của mô hình nào, thể hiện điều gì?",
+   "opts": [
+    "Technology Practice And Cognitive Knowledge – kiến thức thực hành công nghệ.",
+    "Teaching Planning Assessment Content Knowledge – kiến thức lập kế hoạch giảng dạy.",
+    "Technological Pedagogical Content Knowledge – sự tích hợp kiến thức công nghệ, sư phạm và nội dung trong dạy học.",
+    "Test Performance And Criterion Knowledge – kiến thức về tiêu chí kiểm tra."
+   ],
+   "key": "C",
+   "src": "doc",
+   "exp": "TPACK = Technological Pedagogical Content Knowledge, sự tích hợp kiến thức công nghệ, sư phạm và nội dung."
+  },
+  {
+   "id": "C1-Q55",
+   "ch": 1,
+   "topic": "1.9",
+   "no": 55,
+   "label": "Câu 55",
+   "level": "TH",
+   "stem": "Mục nào là lợi ích của công nghệ trong lớp học theo Jennifer Monroe (không phải theo Alexander Lim)?",
+   "opts": [
+    "Thúc đẩy hợp tác và làm việc nhóm.",
+    "Giúp kết nối Internet ở mọi nơi.",
+    "Cập nhật các công nghệ mới.",
+    "Tự phát triển cả thể chất và tinh thần."
+   ],
+   "key": "A",
+   "src": "doc",
+   "exp": "“Thúc đẩy hợp tác và làm việc nhóm” thuộc bảy lợi ích của Jennifer Monroe. B, C, D thuộc bảy lợi ích của Alexander Lim."
+  },
+  {
+   "id": "C1-Q56",
+   "ch": 1,
+   "topic": "1.10",
+   "no": 56,
+   "label": "Câu 56",
+   "level": "VDC",
+   "stem": "Một đề kiểm tra gồm 40 câu Đúng/Sai, hướng dẫn làm bài mơ hồ, và phần lớn câu hỏi chỉ thuộc chương 2 trong khi đề cần bao quát cả 4 chương. Phân tích nào đúng nhất?",
+   "opts": [
+    "Chỉ ảnh hưởng đến độ tin cậy.",
+    "Chỉ ảnh hưởng đến độ giá trị.",
+    "Không ảnh hưởng đến độ tin cậy lẫn độ giá trị vì đề có đủ 40 câu.",
+    "Đoán mò và chỉ dẫn mơ hồ ảnh hưởng độ tin cậy; độ bao phủ nội dung lệch ảnh hưởng độ giá trị."
+   ],
+   "key": "D",
+   "src": "doc",
+   "exp": "Đúng/Sai và chỉ dẫn mơ hồ làm tăng may rủi, sai số nên ảnh hưởng độ tin cậy; nội dung chỉ tập trung chương 2 trong khi cần bao quát 4 chương làm lệch độ bao phủ nên ảnh hưởng độ giá trị."
+  },
+  {
+   "id": "C1-Q57",
+   "ch": 1,
+   "topic": "1.10",
+   "no": 57,
+   "label": "Câu 57",
+   "level": "VDC",
+   "stem": "Tình huống nào cho thấy công nghệ làm giảm khả năng đo đúng mục tiêu (độ giá trị)?",
+   "opts": [
+    "Dùng hệ thống chấm tự động cho câu hỏi nhiều lựa chọn có đáp án duy nhất.",
+    "Dùng ứng dụng nhắc hạn nộp bài.",
+    "Dùng phản hồi tức thời sau mỗi câu luyện tập.",
+    "Dùng phần mềm chấm bài luận phân tích chỉ bằng cách so khớp từ khóa, khiến học sinh viết đúng từ khóa mà không cần lập luận."
+   ],
+   "key": "D",
+   "src": "doc",
+   "exp": "Chấm bài luận chỉ bằng so khớp từ khóa khiến học sinh “viết cho đúng từ khóa”, không đo được năng lực lập luận. Đây là công nghệ không phù hợp làm giảm khả năng đo đúng mục tiêu."
+  },
+  {
+   "id": "C1-Q58",
+   "ch": 1,
+   "topic": "1.10",
+   "no": 58,
+   "label": "Câu 58",
+   "level": "VDC",
+   "stem": "Một phần mềm có nhiều tính năng hấp dẫn nhưng không thu thập được minh chứng về năng lực cần đo. Theo nguyên tắc lựa chọn công nghệ, giáo viên nên:",
+   "opts": [
+    "Chọn ngay vì tính năng hấp dẫn sẽ tăng hứng thú.",
+    "Không chọn làm công cụ chính, hoặc kết hợp công cụ khác, vì mục tiêu và độ giá trị là căn cứ ưu tiên.",
+    "Chọn vì phần mềm hiện đại thì luôn đáng tin cậy.",
+    "Chọn vì chi phí thấp là căn cứ quan trọng nhất."
+   ],
+   "key": "B",
+   "src": "doc",
+   "exp": "Mục tiêu (đánh giá đúng năng lực cần đo) và độ giá trị (thu thập minh chứng phù hợp) là căn cứ ưu tiên; tính năng hấp dẫn hay chi phí không thay thế được."
+  },
+  {
+   "id": "C1-Q59",
+   "ch": 1,
+   "topic": "1.10",
+   "no": 59,
+   "label": "Câu 59",
+   "level": "VDC",
+   "stem": "Một giáo viên ghi điểm kiểm tra thường xuyên cho học sinh suốt học kỳ nhưng chỉ dùng để cộng điểm xếp loại, không phản hồi cho học sinh và không điều chỉnh dạy học. Nhận định đúng nhất là:",
+   "opts": [
+    "Đây là đánh giá quá trình hoàn chỉnh vì diễn ra thường xuyên.",
+    "Đây là Assessment AS Learning vì học sinh được làm nhiều bài.",
+    "Hình thức giống đánh giá quá trình nhưng cách sử dụng kết quả (chỉ để xếp loại) gần với đánh giá tổng kết; cần bổ sung phản hồi và điều chỉnh dạy học.",
+    "Đây là đánh giá đầu vào vì bắt đầu từ đầu học kỳ."
+   ],
+   "key": "C",
+   "src": "doc",
+   "exp": "Hình thức thường xuyên chưa đủ để là đánh giá quá trình; phải xét mục đích sử dụng kết quả. Chỉ dùng cộng điểm xếp loại, không phản hồi hay điều chỉnh dạy học thì gần với tổng kết."
+  },
+  {
+   "id": "C1-Q60",
+   "ch": 1,
+   "topic": "1.10",
+   "no": 60,
+   "label": "Câu 60",
+   "level": "VDC",
+   "stem": "Điểm của em M tăng từ 6 lên 8, trong khi điểm trung bình của lớp là 8,5. Nhận xét nào kết hợp đúng hai khung tham chiếu?",
+   "opts": [
+    "“M đạt vì đủ 8 điểm” là khung nhóm chuẩn; “M kém” là khung phát triển.",
+    "Cả hai nhận xét đều thuộc khung khả năng.",
+    "Cả hai nhận xét đều thuộc khung tiêu chí.",
+    "“M tiến bộ rõ rệt so với đầu kỳ” là khung phát triển; “M vẫn thấp hơn mức trung bình lớp” là khung nhóm chuẩn."
+   ],
+   "key": "D",
+   "src": "doc",
+   "exp": "“Tiến bộ so với đầu kỳ” là khung phát triển (thay đổi theo thời gian); “thấp hơn trung bình lớp” là khung nhóm chuẩn (so sánh với nhóm tham chiếu)."
+  },
+  {
+   "id": "C2-Q001",
+   "ch": 2,
+   "topic": "2.1",
+   "no": 1,
+   "label": "Câu 1",
+   "level": null,
+   "stem": "Ngân hàng câu hỏi gồm hai thành phần cơ bản nào?",
+   "opts": [
+    "Tập hợp câu hỏi được chuẩn hóa và hệ thống lưu trữ, quản lý, tạo đề thi",
+    "Tập hợp đề thi đã tổ chức và hệ thống nhập điểm",
+    "Danh sách người học và hệ thống quản lý lớp",
+    "Bộ tiêu chí đánh giá và hệ thống quản lý học phí"
+   ],
+   "key": "A",
+   "src": "proposed",
+   "exp": null,
+   "basis": {
+    "lv": "T",
+    "refs": [
+     "C2-E01"
+    ],
+    "note": "Định hướng TL1 nêu đúng hai thành phần: tập hợp câu hỏi được chuẩn hóa; hệ thống lưu trữ, quản lý, tạo đề."
+   }
+  },
+  {
+   "id": "C2-Q002",
+   "ch": 2,
+   "topic": "2.1",
+   "no": 2,
+   "label": "Câu 2",
+   "level": null,
+   "stem": "Đặc điểm phân biệt ngân hàng câu hỏi với thư mục lưu tệp đề thi thông thường là gì?",
+   "opts": [
+    "Chỉ lưu đề thi đã sử dụng",
+    "Câu hỏi được chuẩn hóa, mã hóa và gắn thông tin phục vụ quản lý, khai thác",
+    "Chỉ chứa câu hỏi đa lựa chọn",
+    "Không cần cập nhật"
+   ],
+   "key": "B",
+   "src": "proposed",
+   "exp": null,
+   "basis": {
+    "lv": "T",
+    "refs": [
+     "C2-E01",
+     "C2-E10"
+    ],
+    "note": "TL1 nêu “câu hỏi được chuẩn hóa”; TL10 nêu phân loại/mã hóa và quản lý thông tin câu hỏi."
+   }
+  },
+  {
+   "id": "C2-Q003",
+   "ch": 2,
+   "topic": "2.1",
+   "no": 3,
+   "label": "Câu 3",
+   "level": null,
+   "stem": "Mục đích cốt lõi của ngân hàng câu hỏi là gì?",
+   "opts": [
+    "Thay thế hoàn toàn chuẩn đầu ra",
+    "Lưu hồ sơ hành chính",
+    "Hỗ trợ lựa chọn câu hỏi và xây dựng đề thi đáp ứng yêu cầu đánh giá",
+    "Tự quyết định kết quả học tập"
+   ],
+   "key": "C",
+   "src": "proposed",
+   "exp": null,
+   "basis": {
+    "lv": "T",
+    "refs": [
+     "C2-E01"
+    ],
+    "note": "TL1 nêu lợi ích về quản lý, khai thác và tạo đề."
+   }
+  },
+  {
+   "id": "C2-Q004",
+   "ch": 2,
+   "topic": "2.1",
+   "no": 4,
+   "label": "Câu 4",
+   "level": null,
+   "stem": "Vì sao câu hỏi trong ngân hàng cần được chuẩn hóa?",
+   "opts": [
+    "Để mọi câu hỏi có cùng nội dung",
+    "Để loại bỏ khác biệt độ khó",
+    "Để chỉ sử dụng một loại câu hỏi",
+    "Để bảo đảm chất lượng, tính nhất quán và khả năng sử dụng phù hợp"
+   ],
+   "key": "D",
+   "src": "proposed",
+   "exp": null,
+   "basis": {
+    "lv": "T",
+    "refs": [
+     "C2-E01"
+    ],
+    "note": "TL1 nêu lợi ích về “chất lượng, tính nhất quán”."
+   }
+  },
+  {
+   "id": "C2-Q005",
+   "ch": 2,
+   "topic": "2.1",
+   "no": 5,
+   "label": "Câu 5",
+   "level": null,
+   "stem": "Thông tin nào giúp phân loại câu hỏi theo nội dung và mục tiêu giảng dạy?",
+   "opts": [
+    "Mã hóa theo lĩnh vực năng lực và chủ đề/môn học",
+    "Tên người nhập điểm",
+    "Thời gian đăng nhập",
+    "Tên thiết bị soạn câu hỏi"
+   ],
+   "key": "A",
+   "src": "proposed",
+   "exp": null,
+   "basis": {
+    "lv": "G",
+    "refs": [
+     "C2-E10"
+    ],
+    "note": "TL10 có chức năng “phân loại/mã hóa”; ba phương án còn lại không liên quan nội dung hay mục tiêu."
+   }
+  },
+  {
+   "id": "C2-Q006",
+   "ch": 2,
+   "topic": "2.1",
+   "no": 6,
+   "label": "Câu 6",
+   "level": null,
+   "stem": "Dữ liệu thực nghiệm gắn với câu hỏi thường gồm thông tin nào?",
+   "opts": [
+    "Màu sắc và kiểu chữ",
+    "Độ khó và độ phân biệt",
+    "Số lần mở tệp",
+    "Dung lượng tệp"
+   ],
+   "key": "B",
+   "src": "proposed",
+   "exp": null,
+   "basis": {
+    "lv": "G",
+    "refs": [
+     "C2-E07",
+     "C2-E09"
+    ],
+    "note": "TL9 nêu thống kê CTT/IRT là siêu dữ liệu của câu hỏi; TL7 nêu hai chỉ số độ khó và độ phân biệt."
+   }
+  },
+  {
+   "id": "C2-Q007",
+   "ch": 2,
+   "topic": "2.1",
+   "no": 7,
+   "label": "Câu 7",
+   "level": null,
+   "stem": "Ngân hàng câu hỏi hỗ trợ trực tiếp hoạt động nào?",
+   "opts": [
+    "Thay thế dạy học",
+    "Xác định tính cách",
+    "Lưu trữ, quản lý, tìm kiếm và tạo đề thi",
+    "Tự động xây dựng chuẩn đầu ra quốc gia"
+   ],
+   "key": "C",
+   "src": "proposed",
+   "exp": null,
+   "basis": {
+    "lv": "T",
+    "refs": [
+     "C2-E01",
+     "C2-E10"
+    ],
+    "note": "TL1 và TL10 nêu lưu trữ, quản lý, tìm kiếm/lọc, tạo đề."
+   }
+  },
+  {
+   "id": "C2-Q008",
+   "ch": 2,
+   "topic": "2.1",
+   "no": 8,
+   "label": "Câu 8",
+   "level": null,
+   "stem": "Ngân hàng câu hỏi có chất lượng cần hướng tới đặc điểm nào?",
+   "opts": [
+    "Chỉ có câu hỏi khó",
+    "Chỉ có câu hỏi dễ",
+    "Không cần liên kết nội dung",
+    "Bao phủ nội dung, mức độ nhận thức và có thông tin chất lượng phù hợp"
+   ],
+   "key": "D",
+   "src": "proposed",
+   "exp": null,
+   "basis": {
+    "lv": "L",
+    "refs": [
+     "C2-E01"
+    ],
+    "note": "Tài liệu không có đoạn giải thích riêng. Loại trừ: A, B chỉ giữ một mức độ khó; C bỏ liên kết nội dung."
+   }
+  },
+  {
+   "id": "C2-Q009",
+   "ch": 2,
+   "topic": "2.1",
+   "no": 9,
+   "label": "Câu 9",
+   "level": null,
+   "stem": "Lý do cần cập nhật ngân hàng câu hỏi là gì?",
+   "opts": [
+    "Loại bỏ câu hỏi hết giá trị và bổ sung câu hỏi phù hợp",
+    "Giữ nguyên mọi câu hỏi",
+    "Tăng số lượng không cần thẩm định",
+    "Không lưu lịch sử sử dụng"
+   ],
+   "key": "A",
+   "src": "proposed",
+   "exp": null,
+   "basis": {
+    "lv": "G",
+    "refs": [
+     "C2-E02"
+    ],
+    "note": "TL2 có bước cuối “cập nhật và bổ sung”; B, C, D trái với hoạt động cập nhật, quản lý."
+   }
+  },
+  {
+   "id": "C2-Q010",
+   "ch": 2,
+   "topic": "2.1",
+   "no": 10,
+   "label": "Câu 10",
+   "level": null,
+   "stem": "Ngân hàng câu hỏi góp phần nâng cao tính công bằng bằng cách nào?",
+   "opts": [
+    "Dùng một câu hỏi duy nhất",
+    "Quản lý câu hỏi theo tiêu chí và quy trình lựa chọn rõ ràng",
+    "Cho chọn tùy ý không tiêu chí",
+    "Không lưu thông tin câu hỏi"
+   ],
+   "key": "B",
+   "src": "proposed",
+   "exp": null,
+   "basis": {
+    "lv": "L",
+    "refs": [
+     "C2-E10"
+    ],
+    "note": "Tài liệu không có đoạn giải thích riêng về công bằng. Loại trừ: A, C, D đều bỏ tiêu chí hoặc bỏ thông tin quản lý."
+   }
+  },
+  {
+   "id": "C2-Q011",
+   "ch": 2,
+   "topic": "2.1",
+   "no": 11,
+   "label": "Câu 11",
+   "level": null,
+   "stem": "Mỗi câu hỏi được mã hóa nhằm mục đích gì?",
+   "opts": [
+    "Ẩn nội dung với quản trị",
+    "Thay thế đáp án",
+    "Gắn câu hỏi với lĩnh vực, mục tiêu và dữ liệu thực nghiệm",
+    "Chỉ để đánh số"
+   ],
+   "key": "C",
+   "src": "proposed",
+   "exp": null,
+   "basis": {
+    "lv": "G",
+    "refs": [
+     "C2-E09",
+     "C2-E10"
+    ],
+    "note": "TL9 và TL10 nêu phân loại/mã hóa, gắn bản đặc tả và thống kê chỉ số cho câu hỏi."
+   }
+  },
+  {
+   "id": "C2-Q012",
+   "ch": 2,
+   "topic": "2.1",
+   "no": 12,
+   "label": "Câu 12",
+   "level": null,
+   "stem": "Ngân hàng câu hỏi khác đề thi hoàn chỉnh ở điểm nào?",
+   "opts": [
+    "Chỉ chứa tự luận",
+    "Đề thi luôn nhiều câu hơn",
+    "Không có thông tin quản lý",
+    "Là nguồn câu hỏi có thể khai thác để tạo nhiều đề thi"
+   ],
+   "key": "D",
+   "src": "proposed",
+   "exp": null,
+   "basis": {
+    "lv": "G",
+    "refs": [
+     "C2-E01"
+    ],
+    "note": "TL1: ngân hàng là tập hợp câu hỏi kèm hệ thống tạo đề, tức là nguồn để tạo đề."
+   }
+  },
+  {
+   "id": "C2-Q013",
+   "ch": 2,
+   "topic": "2.1",
+   "no": 13,
+   "label": "Câu 13",
+   "level": null,
+   "stem": "Yếu tố nào không phải mục tiêu trực tiếp của ngân hàng câu hỏi?",
+   "opts": [
+    "Quản lý và khai thác câu hỏi",
+    "Tạo đề theo yêu cầu",
+    "Theo dõi thông tin chất lượng",
+    "Thay thế hoàn toàn việc xác định mục tiêu đánh giá"
+   ],
+   "key": "D",
+   "src": "proposed",
+   "exp": null,
+   "basis": {
+    "lv": "G",
+    "refs": [
+     "C2-E01"
+    ],
+    "note": "Câu hỏi phủ định. A, B, C khớp với các lợi ích quản lý, tạo đề, chất lượng trong TL1 nên phương án không phải mục tiêu là D."
+   }
+  },
+  {
+   "id": "C2-Q014",
+   "ch": 2,
+   "topic": "2.1",
+   "no": 14,
+   "label": "Câu 14",
+   "level": null,
+   "stem": "Gắn câu hỏi với bản đặc tả đề thi có ý nghĩa gì?",
+   "opts": [
+    "Lựa chọn câu hỏi theo nội dung và mục tiêu đánh giá",
+    "Tự động biến câu hỏi thành chuẩn hóa",
+    "Loại bỏ rà soát",
+    "Trang trí giao diện"
+   ],
+   "key": "A",
+   "src": "proposed",
+   "exp": null,
+   "basis": {
+    "lv": "G",
+    "refs": [
+     "C2-E09",
+     "C2-E10"
+    ],
+    "note": "TL9 và TL10 nêu việc liên kết/gắn câu hỏi với bản đặc tả."
+   }
+  },
+  {
+   "id": "C2-Q015",
+   "ch": 2,
+   "topic": "2.1",
+   "no": 15,
+   "label": "Câu 15",
+   "level": null,
+   "stem": "Nguyên lý khai thác ngân hàng câu hỏi phù hợp nhất là gì?",
+   "opts": [
+    "Chọn ngẫu nhiên mọi câu hỏi",
+    "Lựa chọn theo nội dung, mục tiêu và đặc tính câu hỏi",
+    "Chỉ chọn câu mới nhất",
+    "Chỉ chọn câu có nhiều phương án"
+   ],
+   "key": "B",
+   "src": "proposed",
+   "exp": null,
+   "basis": {
+    "lv": "L",
+    "refs": [
+     "C2-E10"
+    ],
+    "note": "Tài liệu không có đoạn giải thích riêng. Loại trừ: A, C, D chọn câu không căn cứ nội dung, mục tiêu."
+   }
+  },
+  {
+   "id": "C2-Q016",
+   "ch": 2,
+   "topic": "2.2",
+   "no": 16,
+   "label": "Câu 16",
+   "level": null,
+   "stem": "Bước đầu tiên trong quy trình phát triển ngân hàng đề thi là gì?",
+   "opts": [
+    "Tạo đề thi",
+    "Biên tập vào ngân hàng",
+    "Xác định lĩnh vực đánh giá",
+    "Cập nhật và bổ sung"
+   ],
+   "key": "C",
+   "src": "proposed",
+   "exp": null,
+   "basis": {
+    "lv": "T",
+    "refs": [
+     "C2-E02"
+    ],
+    "note": "Trình tự trong TL2 bắt đầu bằng “Xác định lĩnh vực đánh giá”."
+   }
+  },
+  {
+   "id": "C2-Q017",
+   "ch": 2,
+   "topic": "2.2",
+   "no": 17,
+   "label": "Câu 17",
+   "level": null,
+   "stem": "Sau khi xác định lĩnh vực đánh giá, bước tiếp theo là gì?",
+   "opts": [
+    "Thiết kế bài thi",
+    "Tổ chức thi chính thức",
+    "Tạo đề ngẫu nhiên",
+    "Cập nhật ngân hàng"
+   ],
+   "key": "A",
+   "src": "proposed",
+   "exp": null,
+   "basis": {
+    "lv": "T",
+    "refs": [
+     "C2-E02"
+    ],
+    "note": "Trình tự trong TL2: xác định lĩnh vực đánh giá; thiết kế bài thi."
+   }
+  },
+  {
+   "id": "C2-Q018",
+   "ch": 2,
+   "topic": "2.2",
+   "no": 18,
+   "label": "Câu 18",
+   "level": null,
+   "stem": "Bước nào thu thập dữ liệu thực tế để xem xét hoạt động câu hỏi?",
+   "opts": [
+    "Biên tập vào ngân hàng",
+    "Tổ chức thử nghiệm",
+    "Tạo đề thi",
+    "Xác định người quản trị"
+   ],
+   "key": "B",
+   "src": "proposed",
+   "exp": null,
+   "basis": {
+    "lv": "G",
+    "refs": [
+     "C2-E02"
+    ],
+    "note": "Trong trình tự TL2, “tổ chức thử nghiệm” là bước thu dữ liệu, đứng trước “chọn lựa và gán tham số”."
+   }
+  },
+  {
+   "id": "C2-Q019",
+   "ch": 2,
+   "topic": "2.2",
+   "no": 19,
+   "label": "Câu 19",
+   "level": null,
+   "stem": "Chọn lựa và gán tham số cho câu hỏi diễn ra khi nào?",
+   "opts": [
+    "Trước xác định lĩnh vực",
+    "Sau tạo đề chính thức",
+    "Thay cho thử nghiệm",
+    "Sau khi tổ chức thử nghiệm"
+   ],
+   "key": "D",
+   "src": "proposed",
+   "exp": null,
+   "basis": {
+    "lv": "T",
+    "refs": [
+     "C2-E02"
+    ],
+    "note": "Trình tự trong TL2: tổ chức thử nghiệm; chọn lựa và gán tham số."
+   }
+  },
+  {
+   "id": "C2-Q020",
+   "ch": 2,
+   "topic": "2.2",
+   "no": 20,
+   "label": "Câu 20",
+   "level": null,
+   "stem": "Biên tập vào ngân hàng được thực hiện sau hoạt động nào?",
+   "opts": [
+    "Xác định lĩnh vực",
+    "Thiết kế bài thi",
+    "Chọn lựa và gán tham số",
+    "Cập nhật và bổ sung"
+   ],
+   "key": "C",
+   "src": "proposed",
+   "exp": null,
+   "basis": {
+    "lv": "T",
+    "refs": [
+     "C2-E02"
+    ],
+    "note": "Trình tự trong TL2: chọn lựa và gán tham số; biên tập vào ngân hàng."
+   }
+  },
+  {
+   "id": "C2-Q021",
+   "ch": 2,
+   "topic": "2.2",
+   "no": 21,
+   "label": "Câu 21",
+   "level": null,
+   "stem": "Bước nào dùng câu hỏi đã biên tập để hình thành bài kiểm tra cụ thể?",
+   "opts": [
+    "Tạo đề thi",
+    "Tổ chức thử nghiệm",
+    "Xác định lĩnh vực",
+    "Gán mã người học"
+   ],
+   "key": "A",
+   "src": "proposed",
+   "exp": null,
+   "basis": {
+    "lv": "T",
+    "refs": [
+     "C2-E02"
+    ],
+    "note": "Trình tự trong TL2: biên tập vào ngân hàng; tạo đề thi."
+   }
+  },
+  {
+   "id": "C2-Q022",
+   "ch": 2,
+   "topic": "2.2",
+   "no": 22,
+   "label": "Câu 22",
+   "level": null,
+   "stem": "Bước cuối cùng trong quy trình phát triển ngân hàng là gì?",
+   "opts": [
+    "Thiết kế bài thi",
+    "Cập nhật và bổ sung",
+    "Tổ chức thử nghiệm",
+    "Biên tập vào ngân hàng"
+   ],
+   "key": "B",
+   "src": "proposed",
+   "exp": null,
+   "basis": {
+    "lv": "T",
+    "refs": [
+     "C2-E02"
+    ],
+    "note": "Trình tự trong TL2 kết thúc bằng “cập nhật và bổ sung”."
+   }
+  },
+  {
+   "id": "C2-Q023",
+   "ch": 2,
+   "topic": "2.2",
+   "no": 23,
+   "label": "Câu 23",
+   "level": null,
+   "stem": "Trình tự nào đúng theo tài liệu?",
+   "opts": [
+    "Thiết kế – xác định lĩnh vực – thử nghiệm – tạo đề – biên tập – cập nhật – gán tham số",
+    "Xác định lĩnh vực – thử nghiệm – thiết kế – biên tập – tạo đề – gán tham số – cập nhật",
+    "Xác định lĩnh vực – thiết kế bài thi – thử nghiệm – chọn/gán tham số – biên tập – tạo đề – cập nhật",
+    "Xác định lĩnh vực – thiết kế – biên tập – tạo đề – thử nghiệm – cập nhật – gán tham số"
+   ],
+   "key": "C",
+   "src": "proposed",
+   "exp": null,
+   "basis": {
+    "lv": "T",
+    "refs": [
+     "C2-E02"
+    ],
+    "note": "Khớp đúng trình tự 7 bước trong TL2."
+   }
+  },
+  {
+   "id": "C2-Q024",
+   "ch": 2,
+   "topic": "2.2",
+   "no": 24,
+   "label": "Câu 24",
+   "level": null,
+   "stem": "Mục đích của bước xác định lĩnh vực đánh giá là gì?",
+   "opts": [
+    "Làm rõ phạm vi nội dung/năng lực cần đo lường",
+    "Chọn màu giao diện",
+    "Quyết định điểm số từng người",
+    "Xác định dung lượng lưu trữ"
+   ],
+   "key": "A",
+   "src": "proposed",
+   "exp": null,
+   "basis": {
+    "lv": "G",
+    "refs": [
+     "C2-E02"
+    ],
+    "note": "Tên bước trong TL2 là “xác định lĩnh vực đánh giá”; B, C, D không liên quan phạm vi đánh giá."
+   }
+  },
+  {
+   "id": "C2-Q025",
+   "ch": 2,
+   "topic": "2.2",
+   "no": 25,
+   "label": "Câu 25",
+   "level": null,
+   "stem": "Thiết kế bài thi cần gắn với yếu tố nào?",
+   "opts": [
+    "Số máy tính trong phòng",
+    "Mục tiêu, nội dung và cấu trúc đánh giá",
+    "Tên người nhập dữ liệu",
+    "Lịch sử đăng nhập"
+   ],
+   "key": "B",
+   "src": "proposed",
+   "exp": null,
+   "basis": {
+    "lv": "L",
+    "refs": [
+     "C2-E02"
+    ],
+    "note": "Tài liệu không có đoạn giải thích riêng. Loại trừ: A, C, D không liên quan đến đánh giá."
+   }
+  },
+  {
+   "id": "C2-Q026",
+   "ch": 2,
+   "topic": "2.2",
+   "no": 26,
+   "label": "Câu 26",
+   "level": null,
+   "stem": "Tại sao cần tổ chức thử nghiệm câu hỏi?",
+   "opts": [
+    "Để bỏ qua thẩm định",
+    "Để mọi câu hỏi đều chính thức",
+    "Để tăng số lượng không cần dữ liệu",
+    "Thu thập thông tin thực nghiệm về chất lượng và hoạt động câu hỏi"
+   ],
+   "key": "D",
+   "src": "proposed",
+   "exp": null,
+   "basis": {
+    "lv": "G",
+    "refs": [
+     "C2-E02"
+    ],
+    "note": "TL2 đặt thử nghiệm trước bước gán tham số, nên thử nghiệm cung cấp dữ liệu cho bước sau."
+   }
+  },
+  {
+   "id": "C2-Q027",
+   "ch": 2,
+   "topic": "2.2",
+   "no": 27,
+   "label": "Câu 27",
+   "level": null,
+   "stem": "Gán tham số cho câu hỏi nhằm mục đích gì?",
+   "opts": [
+    "Chỉ định người học làm câu hỏi",
+    "Tạo tên ngắn",
+    "Gắn chỉ số/đặc tính hỗ trợ đánh giá và lựa chọn câu hỏi",
+    "Thay nội dung bằng mã số"
+   ],
+   "key": "C",
+   "src": "proposed",
+   "exp": null,
+   "basis": {
+    "lv": "G",
+    "refs": [
+     "C2-E02",
+     "C2-E07"
+    ],
+    "note": "Tham số gắn với câu hỏi là các chỉ số như độ khó, độ phân biệt (TL7)."
+   }
+  },
+  {
+   "id": "C2-Q028",
+   "ch": 2,
+   "topic": "2.2",
+   "no": 28,
+   "label": "Câu 28",
+   "level": null,
+   "stem": "Điều kiện phù hợp trước khi biên tập câu hỏi vào ngân hàng chính thức là gì?",
+   "opts": [
+    "Câu hỏi đã được xem xét, lựa chọn và có thông tin cần thiết",
+    "Câu hỏi vừa nhập, chưa kiểm tra",
+    "Độ dài giống câu khác",
+    "Do người thâm niên soạn"
+   ],
+   "key": "A",
+   "src": "proposed",
+   "exp": null,
+   "basis": {
+    "lv": "G",
+    "refs": [
+     "C2-E02"
+    ],
+    "note": "Theo trình tự TL2, câu hỏi đã qua thử nghiệm, chọn lựa và gán tham số rồi mới biên tập vào ngân hàng."
+   }
+  },
+  {
+   "id": "C2-Q029",
+   "ch": 2,
+   "topic": "2.2",
+   "no": 29,
+   "label": "Câu 29",
+   "level": null,
+   "stem": "Tạo đề thi từ ngân hàng cần căn cứ chủ yếu vào đâu?",
+   "opts": [
+    "Sở thích người biên tập",
+    "Yêu cầu đánh giá, bản đặc tả và đặc điểm câu hỏi",
+    "Thứ tự nhập câu hỏi",
+    "Số câu mới tạo"
+   ],
+   "key": "B",
+   "src": "proposed",
+   "exp": null,
+   "basis": {
+    "lv": "G",
+    "refs": [
+     "C2-E10"
+    ],
+    "note": "TL10 nêu gắn bản đặc tả và thống kê chỉ số để hỗ trợ tạo đề."
+   }
+  },
+  {
+   "id": "C2-Q030",
+   "ch": 2,
+   "topic": "2.2",
+   "no": 30,
+   "label": "Câu 30",
+   "level": null,
+   "stem": "Cập nhật và bổ sung ngân hàng gồm hoạt động nào?",
+   "opts": [
+    "Chỉ đổi tên thư mục",
+    "Chỉ xóa toàn bộ câu cũ",
+    "Chỉ tăng người dùng",
+    "Rà soát, chỉnh sửa, loại bỏ hoặc bổ sung câu hỏi khi cần"
+   ],
+   "key": "D",
+   "src": "proposed",
+   "exp": null,
+   "basis": {
+    "lv": "G",
+    "refs": [
+     "C2-E02"
+    ],
+    "note": "Bước “cập nhật và bổ sung” trong TL2; A, B, C chỉ làm một việc phiến diện."
+   }
+  },
+  {
+   "id": "C2-Q031",
+   "ch": 2,
+   "topic": "2.2",
+   "no": 31,
+   "label": "Câu 31",
+   "level": null,
+   "stem": "Vì sao không đưa mọi câu hỏi mới soạn vào nhóm đang hoạt động ngay?",
+   "opts": [
+    "Câu hỏi mới luôn khó",
+    "Phần mềm không cho phép",
+    "Cần thử nghiệm, thẩm định và lựa chọn trước khi sử dụng phù hợp",
+    "Ngân hàng chỉ lưu câu cũ"
+   ],
+   "key": "C",
+   "src": "proposed",
+   "exp": null,
+   "basis": {
+    "lv": "G",
+    "refs": [
+     "C2-E02"
+    ],
+    "note": "Theo TL2, câu hỏi phải qua thử nghiệm và chọn lựa trước khi vào ngân hàng."
+   }
+  },
+  {
+   "id": "C2-Q032",
+   "ch": 2,
+   "topic": "2.2",
+   "no": 32,
+   "label": "Câu 32",
+   "level": null,
+   "stem": "Mối quan hệ giữa thiết kế bài thi và bản đặc tả là gì?",
+   "opts": [
+    "Bản đặc tả cụ thể hóa nội dung, mục tiêu và phân bố câu hỏi",
+    "Bản đặc tả chỉ ghi tên người ra đề",
+    "Thiết kế không cần nội dung đánh giá",
+    "Hai hoạt động không liên quan"
+   ],
+   "key": "A",
+   "src": "proposed",
+   "exp": null,
+   "basis": {
+    "lv": "L",
+    "refs": [
+     "C2-E10"
+    ],
+    "note": "Tài liệu không có đoạn giải thích riêng về bản đặc tả. Loại trừ: B, C, D phủ nhận vai trò của nội dung đánh giá."
+   }
+  },
+  {
+   "id": "C2-Q033",
+   "ch": 2,
+   "topic": "2.2",
+   "no": 33,
+   "label": "Câu 33",
+   "level": null,
+   "stem": "Nếu bỏ qua thử nghiệm, rủi ro trực tiếp nào có thể phát sinh?",
+   "opts": [
+    "Ngân hàng tự tăng độ tin cậy",
+    "Thiếu dữ liệu thực nghiệm để đánh giá chất lượng câu hỏi",
+    "Mọi câu hỏi đồng đều",
+    "Không thể lưu trên máy tính"
+   ],
+   "key": "B",
+   "src": "proposed",
+   "exp": null,
+   "basis": {
+    "lv": "G",
+    "refs": [
+     "C2-E02",
+     "C2-Q026"
+    ],
+    "note": "Nhất quán với Câu 26: thử nghiệm để thu dữ liệu thực nghiệm; bỏ qua thì thiếu dữ liệu đó."
+   }
+  },
+  {
+   "id": "C2-Q034",
+   "ch": 2,
+   "topic": "2.2",
+   "no": 34,
+   "label": "Câu 34",
+   "level": null,
+   "stem": "Quy trình phát triển ngân hàng đề thi có tính chất nào?",
+   "opts": [
+    "Chỉ thực hiện một lần",
+    "Chỉ nhập dữ liệu",
+    "Không liên kết mục tiêu",
+    "Liên tục, ngân hàng được cập nhật và bổ sung"
+   ],
+   "key": "D",
+   "src": "proposed",
+   "exp": null,
+   "basis": {
+    "lv": "G",
+    "refs": [
+     "C2-E02"
+    ],
+    "note": "TL2 có bước “cập nhật và bổ sung” sau khi tạo đề."
+   }
+  },
+  {
+   "id": "C2-Q035",
+   "ch": 2,
+   "topic": "2.2",
+   "no": 35,
+   "label": "Câu 35",
+   "level": null,
+   "stem": "Yêu cầu xuyên suốt quy trình xây dựng ngân hàng là gì?",
+   "opts": [
+    "Ưu tiên số lượng hơn chất lượng",
+    "Chỉ dùng một định dạng",
+    "Bảo đảm phù hợp giữa câu hỏi, mục tiêu, nội dung và tiêu chí đánh giá",
+    "Không lưu nguồn gốc câu hỏi"
+   ],
+   "key": "C",
+   "src": "proposed",
+   "exp": null,
+   "basis": {
+    "lv": "L",
+    "refs": [
+     "C2-E02"
+    ],
+    "note": "Tài liệu không có đoạn giải thích riêng. Loại trừ: A, B, D trái yêu cầu chất lượng và quản lý."
+   }
+  },
+  {
+   "id": "C2-Q036",
+   "ch": 2,
+   "topic": "2.3",
+   "no": 36,
+   "label": "Câu 36",
+   "level": null,
+   "stem": "Theo tài liệu, trắc nghiệm khách quan gồm những dạng nào?",
+   "opts": [
+    "Đúng sai, đa lựa chọn, ghép nối, điền khuyết và trả lời ngắn",
+    "Tự luận, vấn đáp, thuyết trình, dự án và quan sát",
+    "Đa lựa chọn, tự luận, ghép nối, vấn đáp và điền khuyết",
+    "Đúng sai, tự luận, điền khuyết, thảo luận và trả lời ngắn"
+   ],
+   "key": "A",
+   "src": "proposed",
+   "exp": null,
+   "basis": {
+    "lv": "T",
+    "refs": [
+     "C2-E03"
+    ],
+    "note": "TL3 liệt kê đúng năm dạng: đúng-sai, đa lựa chọn, ghép nối, điền khuyết, trả lời ngắn."
+   }
+  },
+  {
+   "id": "C2-Q037",
+   "ch": 2,
+   "topic": "2.3",
+   "no": 37,
+   "label": "Câu 37",
+   "level": null,
+   "stem": "Đặc điểm cơ bản của câu hỏi đúng – sai là gì?",
+   "opts": [
+    "Nối hai cột",
+    "Xác định nhận định đúng hay sai",
+    "Viết bài luận dài",
+    "Chọn nhiều phương án đúng"
+   ],
+   "key": "B",
+   "src": "proposed",
+   "exp": null,
+   "basis": {
+    "lv": "G",
+    "refs": [
+     "C2-E03"
+    ],
+    "note": "Suy từ tên dạng câu hỏi trong TL3; A là ghép nối, C là tự luận."
+   }
+  },
+  {
+   "id": "C2-Q038",
+   "ch": 2,
+   "topic": "2.3",
+   "no": 38,
+   "label": "Câu 38",
+   "level": null,
+   "stem": "Câu hỏi đa lựa chọn gồm hai thành phần cơ bản nào?",
+   "opts": [
+    "Mục tiêu và thang điểm",
+    "Đáp án và hướng dẫn chấm",
+    "Phần dẫn (Stem) và các phương án lựa chọn (Options)",
+    "Chủ đề và tài liệu tham khảo"
+   ],
+   "key": "C",
+   "src": "proposed",
+   "exp": null,
+   "basis": {
+    "lv": "T",
+    "refs": [
+     "C2-E04"
+    ],
+    "note": "TL4: Stem là phần dẫn; Options là nhóm lựa chọn."
+   }
+  },
+  {
+   "id": "C2-Q039",
+   "ch": 2,
+   "topic": "2.3",
+   "no": 39,
+   "label": "Câu 39",
+   "level": null,
+   "stem": "Trong câu hỏi đa lựa chọn, Key là gì?",
+   "opts": [
+    "Phần dẫn",
+    "Phương án nhiễu",
+    "Toàn bộ câu hỏi",
+    "Phương án trả lời đúng"
+   ],
+   "key": "D",
+   "src": "proposed",
+   "exp": null,
+   "basis": {
+    "lv": "T",
+    "refs": [
+     "C2-E04"
+    ],
+    "note": "TL4: Key là đáp án đúng."
+   }
+  },
+  {
+   "id": "C2-Q040",
+   "ch": 2,
+   "topic": "2.3",
+   "no": 40,
+   "label": "Câu 40",
+   "level": null,
+   "stem": "Distractors trong câu hỏi đa lựa chọn là gì?",
+   "opts": [
+    "Các phương án nhiễu sai nhưng có tính hợp lý",
+    "Các phương án đúng đồng thời",
+    "Phần hướng dẫn làm bài",
+    "Tiêu chí chấm tự luận"
+   ],
+   "key": "A",
+   "src": "proposed",
+   "exp": null,
+   "basis": {
+    "lv": "T",
+    "refs": [
+     "C2-E04"
+    ],
+    "note": "TL4: Distractors là phương án sai nhưng hợp lý, phù hợp phần dẫn."
+   }
+  },
+  {
+   "id": "C2-Q041",
+   "ch": 2,
+   "topic": "2.3",
+   "no": 41,
+   "label": "Câu 41",
+   "level": null,
+   "stem": "Yêu cầu phù hợp nhất với phương án nhiễu là gì?",
+   "opts": [
+    "Sai rõ ràng để dễ loại",
+    "Hợp lý, phù hợp phần dẫn nhưng không phải đáp án đúng",
+    "Không liên quan nội dung",
+    "Dài hơn hẳn đáp án đúng"
+   ],
+   "key": "B",
+   "src": "proposed",
+   "exp": null,
+   "basis": {
+    "lv": "T",
+    "refs": [
+     "C2-E04"
+    ],
+    "note": "TL4: phương án sai nhưng hợp lý, phù hợp phần dẫn."
+   }
+  },
+  {
+   "id": "C2-Q042",
+   "ch": 2,
+   "topic": "2.3",
+   "no": 42,
+   "label": "Câu 42",
+   "level": null,
+   "stem": "Câu hỏi ghép nối yêu cầu người học làm gì?",
+   "opts": [
+    "Đánh dấu đúng/sai",
+    "Tự viết đoạn văn",
+    "Kết nối các mục ở hai nhóm theo quan hệ phù hợp",
+    "Chọn một đáp án từ bốn lựa chọn"
+   ],
+   "key": "C",
+   "src": "proposed",
+   "exp": null,
+   "basis": {
+    "lv": "G",
+    "refs": [
+     "C2-E03"
+    ],
+    "note": "Suy từ tên dạng “ghép nối” trong TL3; A là đúng-sai, D là đa lựa chọn."
+   }
+  },
+  {
+   "id": "C2-Q043",
+   "ch": 2,
+   "topic": "2.3",
+   "no": 43,
+   "label": "Câu 43",
+   "level": null,
+   "stem": "Câu hỏi điền khuyết có đặc điểm nào?",
+   "opts": [
+    "Luôn có bốn phương án",
+    "Chỉ đánh dấu đúng/sai",
+    "Ghép khái niệm",
+    "Bổ sung từ, cụm từ hoặc nội dung còn thiếu"
+   ],
+   "key": "D",
+   "src": "proposed",
+   "exp": null,
+   "basis": {
+    "lv": "G",
+    "refs": [
+     "C2-E03"
+    ],
+    "note": "Suy từ tên dạng “điền khuyết” trong TL3; B là đúng-sai, C là ghép nối."
+   }
+  },
+  {
+   "id": "C2-Q044",
+   "ch": 2,
+   "topic": "2.3",
+   "no": 44,
+   "label": "Câu 44",
+   "level": null,
+   "stem": "Câu hỏi trả lời ngắn khác đa lựa chọn chủ yếu ở điểm nào?",
+   "opts": [
+    "Tự cung cấp câu trả lời, không có phương án sẵn",
+    "Luôn chọn hai đáp án",
+    "Không có phần dẫn",
+    "Không có đáp án đúng"
+   ],
+   "key": "A",
+   "src": "proposed",
+   "exp": null,
+   "basis": {
+    "lv": "G",
+    "refs": [
+     "C2-E03"
+    ],
+    "note": "TL3 yêu cầu phân biệt theo cách phản hồi; trả lời ngắn không có nhóm lựa chọn (Options) như đa lựa chọn."
+   }
+  },
+  {
+   "id": "C2-Q045",
+   "ch": 2,
+   "topic": "2.3",
+   "no": 45,
+   "label": "Câu 45",
+   "level": null,
+   "stem": "Điểm mạnh thường thấy của câu hỏi đa lựa chọn là gì?",
+   "opts": [
+    "Đo trực tiếp mọi sáng tạo",
+    "Có thể chấm tương đối khách quan và bao quát nhiều nội dung",
+    "Không cần phương án nhiễu",
+    "Không chịu ảnh hưởng diễn đạt"
+   ],
+   "key": "B",
+   "src": "proposed",
+   "exp": null,
+   "basis": {
+    "lv": "L",
+    "refs": [
+     "C2-E03"
+    ],
+    "note": "Tài liệu không ghi ưu điểm cụ thể của từng dạng. Loại trừ: A, C, D là khẳng định tuyệt đối hoặc trái TL4."
+   }
+  },
+  {
+   "id": "C2-Q046",
+   "ch": 2,
+   "topic": "2.3",
+   "no": 46,
+   "label": "Câu 46",
+   "level": null,
+   "stem": "Hạn chế có thể gặp của câu hỏi đúng – sai là gì?",
+   "opts": [
+    "Không thể chấm điểm",
+    "Không thể dùng trong kiểm tra",
+    "Xác suất đoán đúng tương đối cao",
+    "Không thể đánh giá kiến thức"
+   ],
+   "key": "C",
+   "src": "proposed",
+   "exp": null,
+   "basis": {
+    "lv": "T",
+    "refs": [
+     "C1-Q36"
+    ],
+    "note": "Giải thích Câu 36 Chương 1: ít lựa chọn thì xác suất đoán đúng cao."
+   }
+  },
+  {
+   "id": "C2-Q047",
+   "ch": 2,
+   "topic": "2.3",
+   "no": 47,
+   "label": "Câu 47",
+   "level": null,
+   "stem": "Khi xây dựng câu hỏi ghép nối cần chú ý gì?",
+   "opts": [
+    "Hai nhóm không cần cùng chủ đề",
+    "Số mục hai cột luôn phải bằng nhau",
+    "Các lựa chọn trùng lặp tùy ý",
+    "Các mục có quan hệ rõ ràng và cùng cơ sở phân loại"
+   ],
+   "key": "D",
+   "src": "proposed",
+   "exp": null,
+   "basis": {
+    "lv": "L",
+    "refs": [
+     "C2-E03"
+    ],
+    "note": "Tài liệu không có đoạn giải thích riêng. Loại trừ: A, C làm mất quan hệ ghép; B là ràng buộc tuyệt đối."
+   }
+  },
+  {
+   "id": "C2-Q048",
+   "ch": 2,
+   "topic": "2.3",
+   "no": 48,
+   "label": "Câu 48",
+   "level": null,
+   "stem": "Câu hỏi điền khuyết phù hợp nhất để đánh giá khả năng nào?",
+   "opts": [
+    "Nhớ và tái hiện thuật ngữ/thông tin cụ thể",
+    "Phân tích tình huống bằng bài luận",
+    "Thuyết trình sản phẩm",
+    "Đánh giá thái độ qua quan sát"
+   ],
+   "key": "A",
+   "src": "proposed",
+   "exp": null,
+   "basis": {
+    "lv": "L",
+    "refs": [
+     "C2-E03"
+    ],
+    "note": "Tài liệu không có đoạn giải thích riêng. Loại trừ: B, C, D cần bài luận, sản phẩm hoặc quan sát."
+   }
+  },
+  {
+   "id": "C2-Q049",
+   "ch": 2,
+   "topic": "2.3",
+   "no": 49,
+   "label": "Câu 49",
+   "level": null,
+   "stem": "Phần dẫn trong câu hỏi đa lựa chọn cần đáp ứng yêu cầu nào?",
+   "opts": [
+    "Chứa nhiều thông tin không liên quan",
+    "Nêu rõ vấn đề, đủ nghĩa và phù hợp phương án trả lời",
+    "Gợi ý trực tiếp đáp án bằng từ khóa",
+    "Luôn dùng phủ định kép"
+   ],
+   "key": "B",
+   "src": "proposed",
+   "exp": null,
+   "basis": {
+    "lv": "G",
+    "refs": [
+     "C2-E04"
+    ],
+    "note": "TL4 yêu cầu phương án phù hợp phần dẫn; A, C, D là lỗi diễn đạt."
+   }
+  },
+  {
+   "id": "C2-Q050",
+   "ch": 2,
+   "topic": "2.3",
+   "no": 50,
+   "label": "Câu 50",
+   "level": null,
+   "stem": "Lỗi nào làm giảm chất lượng phương án nhiễu?",
+   "opts": [
+    "Các phương án cùng loại nội dung",
+    "Cấu trúc ngữ pháp tương đồng",
+    "Một phương án sai quá vô lý, dễ loại trừ",
+    "Phần dẫn rõ yêu cầu"
+   ],
+   "key": "C",
+   "src": "proposed",
+   "exp": null,
+   "basis": {
+    "lv": "T",
+    "refs": [
+     "C2-E04"
+    ],
+    "note": "TL4 yêu cầu phương án nhiễu sai nhưng hợp lý; phương án quá vô lý là vi phạm yêu cầu này."
+   }
+  },
+  {
+   "id": "C2-Q051",
+   "ch": 2,
+   "topic": "2.3",
+   "no": 51,
+   "label": "Câu 51",
+   "level": null,
+   "stem": "Ưu điểm của câu hỏi trả lời ngắn so với đa lựa chọn là gì?",
+   "opts": [
+    "Không cần đáp án",
+    "Luôn đo sáng tạo bậc cao",
+    "Không thể trả lời sai",
+    "Giảm khả năng đoán mò do không có sẵn phương án"
+   ],
+   "key": "D",
+   "src": "proposed",
+   "exp": null,
+   "basis": {
+    "lv": "G",
+    "refs": [
+     "C2-Q044",
+     "C1-Q36"
+    ],
+    "note": "Nhất quán với Câu 44 (không có phương án sẵn) và giải thích Câu 36 Chương 1 về đoán đáp án."
+   }
+  },
+  {
+   "id": "C2-Q052",
+   "ch": 2,
+   "topic": "2.3",
+   "no": 52,
+   "label": "Câu 52",
+   "level": null,
+   "stem": "Khi chấm câu hỏi trả lời ngắn cần chú ý gì?",
+   "opts": [
+    "Xác định trước đáp án chấp nhận được và quy tắc chấm",
+    "Chấm tùy cảm nhận",
+    "Không cần thống nhất cách viết",
+    "Chấm theo độ dài"
+   ],
+   "key": "A",
+   "src": "proposed",
+   "exp": null,
+   "basis": {
+    "lv": "G",
+    "refs": [
+     "C1-Q37"
+    ],
+    "note": "Giải thích Câu 37 Chương 1: nâng độ tin cậy cần hướng dẫn chấm và tiêu chí thống nhất."
+   }
+  },
+  {
+   "id": "C2-Q053",
+   "ch": 2,
+   "topic": "2.3",
+   "no": 53,
+   "label": "Câu 53",
+   "level": null,
+   "stem": "Dạng câu hỏi nào yêu cầu phân loại mệnh đề thành đúng hoặc sai?",
+   "opts": [
+    "Ghép nối",
+    "Đúng – sai",
+    "Điền khuyết",
+    "Trả lời ngắn"
+   ],
+   "key": "B",
+   "src": "proposed",
+   "exp": null,
+   "basis": {
+    "lv": "G",
+    "refs": [
+     "C2-E03"
+    ],
+    "note": "Suy từ tên dạng “đúng-sai” trong TL3."
+   }
+  },
+  {
+   "id": "C2-Q054",
+   "ch": 2,
+   "topic": "2.3",
+   "no": 54,
+   "label": "Câu 54",
+   "level": null,
+   "stem": "Đánh giá khả năng nhận diện mối quan hệ giữa khái niệm có thể dùng dạng nào?",
+   "opts": [
+    "Chỉ đúng-sai",
+    "Chỉ điền khuyết",
+    "Ghép nối",
+    "Chỉ tự luận dài"
+   ],
+   "key": "C",
+   "src": "proposed",
+   "exp": null,
+   "basis": {
+    "lv": "L",
+    "refs": [
+     "C2-Q042"
+    ],
+    "note": "Nhất quán với Câu 42 (kết nối các mục theo quan hệ). Tài liệu không có đoạn giải thích riêng."
+   }
+  },
+  {
+   "id": "C2-Q055",
+   "ch": 2,
+   "topic": "2.3",
+   "no": 55,
+   "label": "Câu 55",
+   "level": null,
+   "stem": "Nguyên tắc chung khi lựa chọn loại câu hỏi là gì?",
+   "opts": [
+    "Chọn dạng dễ soạn nhất",
+    "Dùng duy nhất một dạng",
+    "Theo sở thích người ra đề",
+    "Căn cứ chuẩn đầu ra, mục tiêu, nội dung và đặc điểm từng dạng"
+   ],
+   "key": "D",
+   "src": "proposed",
+   "exp": null,
+   "basis": {
+    "lv": "L",
+    "refs": [
+     "C2-E03"
+    ],
+    "note": "Tài liệu không có đoạn giải thích riêng. Loại trừ: A, B, C không căn cứ mục tiêu đánh giá."
+   }
+  },
+  {
+   "id": "C2-Q056",
+   "ch": 2,
+   "topic": "2.4",
+   "no": 56,
+   "label": "Câu 56",
+   "level": null,
+   "stem": "Mô hình nền tảng của CTT được biểu diễn như thế nào?",
+   "opts": [
+    "X = T + E",
+    "X = T − E",
+    "T = X + E",
+    "E = X + T"
+   ],
+   "key": "A",
+   "src": "proposed",
+   "exp": null,
+   "basis": {
+    "lv": "T",
+    "refs": [
+     "C2-E05"
+    ],
+    "note": "TL5 nêu mô hình X = T + E."
+   }
+  },
+  {
+   "id": "C2-Q057",
+   "ch": 2,
+   "topic": "2.4",
+   "no": 57,
+   "label": "Câu 57",
+   "level": null,
+   "stem": "Trong X = T + E, X biểu thị điều gì?",
+   "opts": [
+    "Điểm thực",
+    "Điểm quan sát",
+    "Sai số đo",
+    "Độ tin cậy"
+   ],
+   "key": "B",
+   "src": "proposed",
+   "exp": null,
+   "basis": {
+    "lv": "T",
+    "refs": [
+     "C2-E05"
+    ],
+    "note": "TL5 nêu lần lượt X, T, E: điểm quan sát, điểm thực, sai số."
+   }
+  },
+  {
+   "id": "C2-Q058",
+   "ch": 2,
+   "topic": "2.4",
+   "no": 58,
+   "label": "Câu 58",
+   "level": null,
+   "stem": "Trong X = T + E, T được hiểu là gì?",
+   "opts": [
+    "Điểm quan sát một lần thi",
+    "Sai số do câu hỏi",
+    "Điểm thực – kỳ vọng điểm qua các lần đo tương đương",
+    "Độ khó câu hỏi"
+   ],
+   "key": "C",
+   "src": "proposed",
+   "exp": null,
+   "basis": {
+    "lv": "T",
+    "refs": [
+     "C2-E05"
+    ],
+    "note": "TL5: T là điểm thực."
+   }
+  },
+  {
+   "id": "C2-Q059",
+   "ch": 2,
+   "topic": "2.4",
+   "no": 59,
+   "label": "Câu 59",
+   "level": null,
+   "stem": "Trong mô hình CTT, E biểu thị điều gì?",
+   "opts": [
+    "Điểm thực",
+    "Tổng điểm",
+    "Độ phân biệt",
+    "Sai số đo"
+   ],
+   "key": "D",
+   "src": "proposed",
+   "exp": null,
+   "basis": {
+    "lv": "T",
+    "refs": [
+     "C2-E05"
+    ],
+    "note": "TL5: E là sai số."
+   }
+  },
+  {
+   "id": "C2-Q060",
+   "ch": 2,
+   "topic": "2.4",
+   "no": 60,
+   "label": "Câu 60",
+   "level": null,
+   "stem": "Công thức xác định sai số theo CTT là gì?",
+   "opts": [
+    "E = X − T",
+    "E = T − X",
+    "E = X + T",
+    "E = X/T"
+   ],
+   "key": "A",
+   "src": "proposed",
+   "exp": null,
+   "basis": {
+    "lv": "T",
+    "refs": [
+     "C2-E05"
+    ],
+    "note": "Biến đổi từ X = T + E (TL5): E = X − T."
+   }
+  },
+  {
+   "id": "C2-Q061",
+   "ch": 2,
+   "topic": "2.4",
+   "no": 61,
+   "label": "Câu 61",
+   "level": null,
+   "stem": "Điểm quan sát của một lần thi có đặc điểm nào?",
+   "opts": [
+    "Luôn bằng điểm thực",
+    "Bao gồm điểm thực và sai số đo",
+    "Chỉ phản ánh sai số",
+    "Không chịu ảnh hưởng điều kiện đo"
+   ],
+   "key": "B",
+   "src": "proposed",
+   "exp": null,
+   "basis": {
+    "lv": "T",
+    "refs": [
+     "C2-E05"
+    ],
+    "note": "Suy trực tiếp từ X = T + E (TL5)."
+   }
+  },
+  {
+   "id": "C2-Q062",
+   "ch": 2,
+   "topic": "2.4",
+   "no": 62,
+   "label": "Câu 62",
+   "level": null,
+   "stem": "Độ tin cậy được hiểu phù hợp nhất là gì?",
+   "opts": [
+    "Mức độ bao phủ nội dung",
+    "Mức độ có nhiều phương án",
+    "Mức độ nhất quán/chính xác của điểm số trong quần thể và điều kiện đo xác định",
+    "Mức độ khó đề thi"
+   ],
+   "key": "C",
+   "src": "proposed",
+   "exp": null,
+   "basis": {
+    "lv": "T",
+    "refs": [
+     "C2-E06"
+    ],
+    "note": "TL6: độ tin cậy là mức nhất quán/chính xác của điểm số."
+   }
+  },
+  {
+   "id": "C2-Q063",
+   "ch": 2,
+   "topic": "2.4",
+   "no": 63,
+   "label": "Câu 63",
+   "level": null,
+   "stem": "Tính giá trị liên quan chủ yếu đến điều gì?",
+   "opts": [
+    "Số lượng câu hỏi",
+    "Mức nhất quán giữa hai lần nhập điểm",
+    "Tốc độ làm bài",
+    "Bằng chứng và lý luận hỗ trợ diễn giải, sử dụng điểm cho mục đích dự kiến"
+   ],
+   "key": "D",
+   "src": "proposed",
+   "exp": null,
+   "basis": {
+    "lv": "T",
+    "refs": [
+     "C2-E06"
+    ],
+    "note": "TL6: tính giá trị là bằng chứng/lý luận hỗ trợ diễn giải và sử dụng điểm cho mục đích dự kiến."
+   }
+  },
+  {
+   "id": "C2-Q064",
+   "ch": 2,
+   "topic": "2.4",
+   "no": 64,
+   "label": "Câu 64",
+   "level": null,
+   "stem": "Phát biểu nào đúng về độ tin cậy và tính giá trị?",
+   "opts": [
+    "Độ tin cậy cao chưa đủ bảo đảm cách sử dụng điểm phù hợp",
+    "Hai khái niệm đồng nhất",
+    "Tính giá trị không cần bằng chứng",
+    "Độ tin cậy cao luôn chứng minh đo đúng mục tiêu"
+   ],
+   "key": "A",
+   "src": "proposed",
+   "exp": null,
+   "basis": {
+    "lv": "T",
+    "refs": [
+     "C2-E06",
+     "C1-Q42"
+    ],
+    "note": "Đề bài TL6 nêu độ tin cậy cao chưa đủ bảo đảm tính giá trị; khớp giải thích Câu 42 Chương 1."
+   }
+  },
+  {
+   "id": "C2-Q065",
+   "ch": 2,
+   "topic": "2.4",
+   "no": 65,
+   "label": "Câu 65",
+   "level": null,
+   "stem": "Bài thi nhất quán nhưng bỏ sót nội dung quan trọng cho thấy điều gì?",
+   "opts": [
+    "Chắc chắn có giá trị cao",
+    "Độ tin cậy không tự động bảo đảm tính giá trị",
+    "Không có sai số",
+    "Không cần điều chỉnh"
+   ],
+   "key": "B",
+   "src": "proposed",
+   "exp": null,
+   "basis": {
+    "lv": "T",
+    "refs": [
+     "C2-E06",
+     "C1-Q42"
+    ],
+    "note": "Khớp TL6 và giải thích Câu 42 Chương 1."
+   }
+  },
+  {
+   "id": "C2-Q066",
+   "ch": 2,
+   "topic": "2.4",
+   "no": 66,
+   "label": "Câu 66",
+   "level": null,
+   "stem": "Chỉ số độ khó câu hỏi nhị phân thường ký hiệu là gì?",
+   "opts": [
+    "D",
+    "r",
+    "p",
+    "α"
+   ],
+   "key": "C",
+   "src": "proposed",
+   "exp": null,
+   "basis": {
+    "lv": "T",
+    "refs": [
+     "C2-E07"
+    ],
+    "note": "TL7: “chỉ số độ khó p_i”."
+   }
+  },
+  {
+   "id": "C2-Q067",
+   "ch": 2,
+   "topic": "2.4",
+   "no": 67,
+   "label": "Câu 67",
+   "level": null,
+   "stem": "Trong CTT, p_i thường biểu thị điều gì?",
+   "opts": [
+    "Tỷ lệ trả lời sai",
+    "Tổng điểm bài thi",
+    "Độ tin cậy",
+    "Tỷ lệ người trả lời đúng câu hỏi"
+   ],
+   "key": "D",
+   "src": "proposed",
+   "exp": null,
+   "basis": {
+    "lv": "T",
+    "refs": [
+     "C2-E07",
+     "C2-BS01"
+    ],
+    "note": "TL7: p_i là tỷ lệ trả lời đúng."
+   }
+  },
+  {
+   "id": "C2-Q068",
+   "ch": 2,
+   "topic": "2.4",
+   "no": 68,
+   "label": "Câu 68",
+   "level": null,
+   "stem": "Khi p_i càng cao, câu hỏi được xem là thế nào?",
+   "opts": [
+    "Càng dễ",
+    "Càng khó",
+    "Có độ phân biệt càng cao",
+    "Có độ tin cậy thấp hơn"
+   ],
+   "key": "A",
+   "src": "proposed",
+   "exp": null,
+   "basis": {
+    "lv": "T",
+    "refs": [
+     "C2-BS01",
+     "C2-E07"
+    ],
+    "note": "Lời giải BS1: p_i càng cao thì câu hỏi càng dễ đối với nhóm làm bài."
+   }
+  },
+  {
+   "id": "C2-Q069",
+   "ch": 2,
+   "topic": "2.4",
+   "no": 69,
+   "label": "Câu 69",
+   "level": null,
+   "stem": "p_i = 1 có ý nghĩa gì trong mẫu?",
+   "opts": [
+    "Không ai đúng",
+    "Tất cả người trong mẫu trả lời đúng",
+    "Một nửa trả lời đúng",
+    "Không có dữ liệu"
+   ],
+   "key": "B",
+   "src": "proposed",
+   "exp": null,
+   "basis": {
+    "lv": "T",
+    "refs": [
+     "C2-BS01"
+    ],
+    "note": "p_i = số người trả lời đúng/N (lời giải BS1); p_i = 1 nghĩa là số người đúng bằng N."
+   }
+  },
+  {
+   "id": "C2-Q070",
+   "ch": 2,
+   "topic": "2.4",
+   "no": 70,
+   "label": "Câu 70",
+   "level": null,
+   "stem": "Với câu hỏi nhị phân, q_i được xác định như thế nào?",
+   "opts": [
+    "q_i = p_i",
+    "q_i = p_i²",
+    "q_i = 1 − p_i",
+    "q_i = 1 + p_i"
+   ],
+   "key": "C",
+   "src": "proposed",
+   "exp": null,
+   "basis": {
+    "lv": "T",
+    "refs": [
+     "C2-BS02"
+    ],
+    "note": "Lời giải BS2: q_i = 1 − p_i."
+   }
+  },
+  {
+   "id": "C2-Q071",
+   "ch": 2,
+   "topic": "2.4",
+   "no": 71,
+   "label": "Câu 71",
+   "level": null,
+   "stem": "Phương sai điểm câu hỏi nhị phân trong quần thể là gì?",
+   "opts": [
+    "p_i + q_i",
+    "p_i − q_i",
+    "p_i/q_i",
+    "p_i(1 − p_i) = p_iq_i"
+   ],
+   "key": "D",
+   "src": "proposed",
+   "exp": null,
+   "basis": {
+    "lv": "T",
+    "refs": [
+     "C2-BS04",
+     "C2-BS02"
+    ],
+    "note": "Lời giải BS4: phương sai = p_i(1−p_i); BS2: q_i = 1 − p_i."
+   }
+  },
+  {
+   "id": "C2-Q072",
+   "ch": 2,
+   "topic": "2.4",
+   "no": 72,
+   "label": "Câu 72",
+   "level": null,
+   "stem": "Phương sai câu hỏi nhị phân lớn nhất khi nào?",
+   "opts": [
+    "p_i = 0,5",
+    "p_i = 0",
+    "p_i = 1",
+    "p_i = 0,1"
+   ],
+   "key": "A",
+   "src": "proposed",
+   "exp": null,
+   "basis": {
+    "lv": "T",
+    "refs": [
+     "C2-E08"
+    ],
+    "note": "TL8: phương sai p(1-p) lớn nhất khi p = .5."
+   }
+  },
+  {
+   "id": "C2-Q073",
+   "ch": 2,
+   "topic": "2.4",
+   "no": 73,
+   "label": "Câu 73",
+   "level": null,
+   "stem": "Câu quá dễ hoặc quá khó thường có đặc điểm nào về biến thiên điểm?",
+   "opts": [
+    "Luôn có phương sai lớn nhất",
+    "Tạo ít biến thiên điểm trong mẫu",
+    "Luôn phân biệt tốt",
+    "Luôn có độ tin cậy cao"
+   ],
+   "key": "B",
+   "src": "proposed",
+   "exp": null,
+   "basis": {
+    "lv": "T",
+    "refs": [
+     "C2-E08"
+    ],
+    "note": "TL8: câu quá dễ/khó ít biến thiên."
+   }
+  },
+  {
+   "id": "C2-Q074",
+   "ch": 2,
+   "topic": "2.4",
+   "no": 74,
+   "label": "Câu 74",
+   "level": null,
+   "stem": "Độ phân biệt theo nhóm cao và thấp được tính bằng biểu thức nào?",
+   "opts": [
+    "p_H + p_L",
+    "p_L − p_H",
+    "p_H − p_L",
+    "p_H × p_L"
+   ],
+   "key": "C",
+   "src": "proposed",
+   "exp": null,
+   "basis": {
+    "lv": "T",
+    "refs": [
+     "C2-E07"
+    ],
+    "note": "TL7: D_i = p_H − p_L."
+   }
+  },
+  {
+   "id": "C2-Q075",
+   "ch": 2,
+   "topic": "2.4",
+   "no": 75,
+   "label": "Câu 75",
+   "level": null,
+   "stem": "Trong D_i = p_H − p_L, p_H là gì?",
+   "opts": [
+    "Tỷ lệ đúng toàn mẫu",
+    "Tỷ lệ sai nhóm thấp",
+    "Tỷ lệ đúng nhóm thấp",
+    "Tỷ lệ trả lời đúng của nhóm tổng điểm cao"
+   ],
+   "key": "D",
+   "src": "proposed",
+   "exp": null,
+   "basis": {
+    "lv": "T",
+    "refs": [
+     "C2-BS06",
+     "C2-E07"
+    ],
+    "note": "Lời giải BS6 tính p_H từ nhóm điểm cao."
+   }
+  },
+  {
+   "id": "C2-Q076",
+   "ch": 2,
+   "topic": "2.4",
+   "no": 76,
+   "label": "Câu 76",
+   "level": null,
+   "stem": "Nếu D_i > 0, cách diễn giải phù hợp là gì?",
+   "opts": [
+    "Nhóm cao trả lời đúng nhiều hơn nhóm thấp",
+    "Nhóm thấp đúng nhiều hơn nhóm cao",
+    "Hai nhóm có tỷ lệ đúng bằng nhau",
+    "Câu hỏi không có đáp án"
+   ],
+   "key": "A",
+   "src": "proposed",
+   "exp": null,
+   "basis": {
+    "lv": "T",
+    "refs": [
+     "C2-BS20",
+     "C2-E07"
+    ],
+    "note": "TL7 và lời giải BS20: D dương cho thấy nhóm cao trả lời đúng nhiều hơn."
+   }
+  },
+  {
+   "id": "C2-Q077",
+   "ch": 2,
+   "topic": "2.4",
+   "no": 77,
+   "label": "Câu 77",
+   "level": null,
+   "stem": "Nếu D_i < 0, cần ưu tiên xem xét điều gì?",
+   "opts": [
+    "Tăng số phương án",
+    "Kiểm tra đáp án, diễn đạt, nội dung hoặc cách chia nhóm",
+    "Giữ nguyên mọi trường hợp",
+    "Tăng thời gian làm bài"
+   ],
+   "key": "B",
+   "src": "proposed",
+   "exp": null,
+   "basis": {
+    "lv": "T",
+    "refs": [
+     "C2-E07",
+     "C2-BS07"
+    ],
+    "note": "TL7: D âm cần rà soát; lời giải BS7 cũng nêu giá trị âm là dấu hiệu cần rà soát câu hỏi."
+   }
+  },
+  {
+   "id": "C2-Q078",
+   "ch": 2,
+   "topic": "2.4",
+   "no": 78,
+   "label": "Câu 78",
+   "level": null,
+   "stem": "Khoảng giá trị của D_i theo tài liệu là gì?",
+   "opts": [
+    "0 đến 1",
+    "0 đến 100",
+    "−1 đến 1",
+    "−100 đến 100"
+   ],
+   "key": "C",
+   "src": "proposed",
+   "exp": null,
+   "basis": {
+    "lv": "G",
+    "refs": [
+     "C2-E07"
+    ],
+    "note": "p_H và p_L là tỷ lệ từ 0 đến 1, nên hiệu p_H − p_L nằm trong khoảng −1 đến 1."
+   }
+  },
+  {
+   "id": "C2-Q079",
+   "ch": 2,
+   "topic": "2.4",
+   "no": 79,
+   "label": "Câu 79",
+   "level": null,
+   "stem": "Chọn nhóm 27% trong phân tích nhóm cao – thấp được xem là gì?",
+   "opts": [
+    "Quy tắc bắt buộc duy nhất",
+    "Sai sót trong CTT",
+    "Chỉ áp dụng câu tự luận",
+    "Một quy ước thường gặp"
+   ],
+   "key": "D",
+   "src": "proposed",
+   "exp": null,
+   "basis": {
+    "lv": "L",
+    "refs": [
+     "C2-Q074"
+    ],
+    "note": "Tài liệu không có đoạn giải thích về mốc 27%. Loại trừ: A, B, C là khẳng định tuyệt đối hoặc sai bản chất."
+   }
+  },
+  {
+   "id": "C2-Q080",
+   "ch": 2,
+   "topic": "2.4",
+   "no": 80,
+   "label": "Câu 80",
+   "level": null,
+   "stem": "Tương quan câu hỏi với tổng điểm đã hiệu chỉnh có tác dụng gì?",
+   "opts": [
+    "Xem xét mức liên hệ câu hỏi với tổng điểm còn lại",
+    "Đo thời gian làm bài",
+    "Đo số phương án nhiễu",
+    "Xác định ngày tạo câu hỏi"
+   ],
+   "key": "A",
+   "src": "proposed",
+   "exp": null,
+   "basis": {
+    "lv": "G",
+    "refs": [
+     "C2-Q081"
+    ],
+    "note": "Suy từ chính Câu 81: điểm câu hỏi được loại khỏi tổng điểm khi tính tương quan đã hiệu chỉnh."
+   }
+  },
+  {
+   "id": "C2-Q081",
+   "ch": 2,
+   "topic": "2.4",
+   "no": 81,
+   "label": "Câu 81",
+   "level": null,
+   "stem": "Vì sao loại điểm câu hỏi khỏi tổng điểm khi tính tương quan đã hiệu chỉnh?",
+   "opts": [
+    "Làm điểm tổng nhỏ hơn",
+    "Tránh tương quan tăng do câu hỏi tự nằm trong tổng điểm",
+    "Tăng số người dự thi",
+    "Loại sai số nhập liệu"
+   ],
+   "key": "B",
+   "src": "proposed",
+   "exp": null,
+   "basis": {
+    "lv": "L",
+    "refs": [
+     "C2-Q080"
+    ],
+    "note": "Tài liệu không có đoạn giải thích riêng. Loại trừ: A, C, D không liên quan đến tương quan."
+   }
+  },
+  {
+   "id": "C2-Q082",
+   "ch": 2,
+   "topic": "2.4",
+   "no": 82,
+   "label": "Câu 82",
+   "level": null,
+   "stem": "Tương quan câu hỏi với tổng điểm còn lại thấp có thể do nguyên nhân nào?",
+   "opts": [
+    "Chỉ do có đáp án đúng",
+    "Chỉ do phần mềm tính sai",
+    "Nội dung khác biệt, câu quá dễ/khó hoặc mẫu đồng nhất",
+    "Luôn do gian lận"
+   ],
+   "key": "C",
+   "src": "proposed",
+   "exp": null,
+   "basis": {
+    "lv": "G",
+    "refs": [
+     "C2-E08"
+    ],
+    "note": "TL8 nêu câu quá dễ/khó ít biến thiên; A, B, D quy về một nguyên nhân duy nhất."
+   }
+  },
+  {
+   "id": "C2-Q083",
+   "ch": 2,
+   "topic": "2.4",
+   "no": 83,
+   "label": "Câu 83",
+   "level": null,
+   "stem": "Ở cấp độ câu hỏi, CTT thường xem xét chỉ số nào?",
+   "opts": [
+    "Chỉ phân bố điểm toàn bài",
+    "Chỉ độ tin cậy bài thi",
+    "Chỉ sai số tổng thể",
+    "Độ khó, độ phân biệt và hoạt động phương án nhiễu"
+   ],
+   "key": "D",
+   "src": "proposed",
+   "exp": null,
+   "basis": {
+    "lv": "G",
+    "refs": [
+     "C2-E07",
+     "C2-E08"
+    ],
+    "note": "TL7 và TL8 phân tích độ khó, độ phân biệt ở cấp câu hỏi; A, B, C thuộc cấp bài thi."
+   }
+  },
+  {
+   "id": "C2-Q084",
+   "ch": 2,
+   "topic": "2.4",
+   "no": 84,
+   "label": "Câu 84",
+   "level": null,
+   "stem": "Ở cấp độ bài thi, nội dung nào thường được xem xét?",
+   "opts": [
+    "Phân bố điểm, độ tin cậy và sai số đo",
+    "Chỉ đáp án đúng từng câu",
+    "Chỉ độ dài câu hỏi",
+    "Chỉ số lượng người soạn"
+   ],
+   "key": "A",
+   "src": "proposed",
+   "exp": null,
+   "basis": {
+    "lv": "G",
+    "refs": [
+     "C2-BS13",
+     "C2-BS08"
+    ],
+    "note": "Các câu BS tính độ tin cậy và SEM cho cả bài thi; B, C, D thuộc cấp câu hỏi hoặc không liên quan."
+   }
+  },
+  {
+   "id": "C2-Q085",
+   "ch": 2,
+   "topic": "2.4",
+   "no": 85,
+   "label": "Câu 85",
+   "level": null,
+   "stem": "Một lần thi cung cấp trực tiếp thông tin nào trong mô hình CTT?",
+   "opts": [
+    "Điểm thực chính xác",
+    "Điểm quan sát X",
+    "Sai số E riêng biệt chính xác",
+    "Năng lực tuyệt đối"
+   ],
+   "key": "B",
+   "src": "proposed",
+   "exp": null,
+   "basis": {
+    "lv": "G",
+    "refs": [
+     "C2-E05"
+    ],
+    "note": "TL5: X là điểm quan sát; T và E là thành phần lý thuyết của mô hình."
+   }
+  },
+  {
+   "id": "C2-Q086",
+   "ch": 2,
+   "topic": "2.4",
+   "no": 86,
+   "label": "Câu 86",
+   "level": null,
+   "stem": "Giả định sai số có kỳ vọng bằng 0 qua các lần đo tương đương viết thế nào?",
+   "opts": [
+    "E(X)=0",
+    "E(T)=0",
+    "E(E)=0",
+    "E(X+T)=0"
+   ],
+   "key": "C",
+   "src": "proposed",
+   "exp": null,
+   "basis": {
+    "lv": "T",
+    "refs": [
+     "C2-E05"
+    ],
+    "note": "TL5: kỳ vọng sai số bằng 0."
+   }
+  },
+  {
+   "id": "C2-Q087",
+   "ch": 2,
+   "topic": "2.4",
+   "no": 87,
+   "label": "Câu 87",
+   "level": null,
+   "stem": "Cov(T,E)=0 thể hiện điều gì?",
+   "opts": [
+    "Điểm quan sát luôn bằng điểm thực",
+    "Sai số luôn dương",
+    "Điểm thực luôn bằng 0",
+    "Điểm thực và sai số không tương quan trong quần thể"
+   ],
+   "key": "D",
+   "src": "proposed",
+   "exp": null,
+   "basis": {
+    "lv": "T",
+    "refs": [
+     "C2-E05"
+    ],
+    "note": "TL5: điểm thực và sai số không tương quan."
+   }
+  },
+  {
+   "id": "C2-Q088",
+   "ch": 2,
+   "topic": "2.4",
+   "no": 88,
+   "label": "Câu 88",
+   "level": null,
+   "stem": "Giả định bổ sung thường gặp về sai số khi ước lượng độ tin cậy từ hai phép đo là gì?",
+   "opts": [
+    "Cov(E1,E2)=0",
+    "E1=E2 luôn luôn",
+    "E1+E2=1",
+    "Cov(T,E)=1"
+   ],
+   "key": "A",
+   "src": "proposed",
+   "exp": null,
+   "basis": {
+    "lv": "G",
+    "refs": [
+     "C2-E05"
+    ],
+    "note": "TL5 nêu “giả định bổ sung về quan hệ sai số khi ước lượng độ tin cậy”; A là phương án nói sai số hai phép đo không tương quan."
+   }
+  },
+  {
+   "id": "C2-Q089",
+   "ch": 2,
+   "topic": "2.4",
+   "no": 89,
+   "label": "Câu 89",
+   "level": null,
+   "stem": "Nhận định nào đúng về tham số ước lượng từ mẫu?",
+   "opts": [
+    "Luôn đúng cố định cho mọi quần thể",
+    "Cần phân biệt với tham số lý thuyết trong quần thể",
+    "Không bị ảnh hưởng bởi chọn mẫu",
+    "Không cần diễn giải theo điều kiện đo"
+   ],
+   "key": "B",
+   "src": "proposed",
+   "exp": null,
+   "basis": {
+    "lv": "G",
+    "refs": [
+     "C2-BS04",
+     "C2-BS05"
+    ],
+    "note": "BS4 và BS5 tính riêng phương sai quần thể và phương sai mẫu, tức là có phân biệt hai loại."
+   }
+  },
+  {
+   "id": "C2-Q090",
+   "ch": 2,
+   "topic": "2.4",
+   "no": 90,
+   "label": "Câu 90",
+   "level": null,
+   "stem": "Vì sao không nên loại câu hỏi chỉ theo một ngưỡng máy móc?",
+   "opts": [
+    "Chỉ số CTT không có ý nghĩa",
+    "Mọi câu hỏi đều phải giữ",
+    "Cần xét mục đích, nội dung, mẫu và bằng chứng tổng hợp",
+    "Độ khó và độ phân biệt không liên quan chất lượng"
+   ],
+   "key": "C",
+   "src": "proposed",
+   "exp": null,
+   "basis": {
+    "lv": "T",
+    "refs": [
+     "C2-E08"
+    ],
+    "note": "TL8: cần xét nội dung, mục đích, mẫu và bằng chứng tổng hợp."
+   }
+  },
+  {
+   "id": "C2-Q091",
+   "ch": 2,
+   "topic": "2.5",
+   "no": 91,
+   "label": "Câu 91",
+   "level": null,
+   "stem": "Thông tin nào thuộc siêu dữ liệu quản lý câu hỏi?",
+   "opts": [
+    "Tác giả câu hỏi (Item author)",
+    "Mật khẩu người học",
+    "Địa chỉ nhà người biên soạn",
+    "Lịch sử duyệt web"
+   ],
+   "key": "A",
+   "src": "proposed",
+   "exp": null,
+   "basis": {
+    "lv": "T",
+    "refs": [
+     "C2-E09"
+    ],
+    "note": "TL9 liệt kê “tác giả” trong siêu dữ liệu."
+   }
+  },
+  {
+   "id": "C2-Q092",
+   "ch": 2,
+   "topic": "2.5",
+   "no": 92,
+   "label": "Câu 92",
+   "level": null,
+   "stem": "Item status có thể thể hiện trạng thái nào theo tài liệu?",
+   "opts": [
+    "Đã mở, đã đóng, đã in",
+    "Mới, thử nghiệm, đang hoạt động, ngừng sử dụng",
+    "Đúng, sai, chưa biết",
+    "Công khai, riêng tư, ngoại tuyến"
+   ],
+   "key": "B",
+   "src": "proposed",
+   "exp": null,
+   "basis": {
+    "lv": "G",
+    "refs": [
+     "C2-E09"
+    ],
+    "note": "TL9 liệt kê “trạng thái”; B là phương án mô tả vòng đời sử dụng của câu hỏi."
+   }
+  },
+  {
+   "id": "C2-Q093",
+   "ch": 2,
+   "topic": "2.5",
+   "no": 93,
+   "label": "Câu 93",
+   "level": null,
+   "stem": "Item history có thể lưu thông tin nào?",
+   "opts": [
+    "Màu nền giao diện",
+    "Mật khẩu tài khoản",
+    "Ngày sử dụng và các lần rà soát/đánh giá câu hỏi",
+    "Địa chỉ IP người học"
+   ],
+   "key": "C",
+   "src": "proposed",
+   "exp": null,
+   "basis": {
+    "lv": "G",
+    "refs": [
+     "C2-E09"
+    ],
+    "note": "TL9 liệt kê “lịch sử câu hỏi”."
+   }
+  },
+  {
+   "id": "C2-Q094",
+   "ch": 2,
+   "topic": "2.5",
+   "no": 94,
+   "label": "Câu 94",
+   "level": null,
+   "stem": "Linkage to test blueprint có ý nghĩa gì?",
+   "opts": [
+    "Liên kết hồ sơ nhân sự",
+    "Liên kết lịch thi",
+    "Liên kết bảng điểm cá nhân",
+    "Liên kết câu hỏi với bản đặc tả đề thi"
+   ],
+   "key": "D",
+   "src": "proposed",
+   "exp": null,
+   "basis": {
+    "lv": "T",
+    "refs": [
+     "C2-E09"
+    ],
+    "note": "TL9 liệt kê “liên kết bản đặc tả”."
+   }
+  },
+  {
+   "id": "C2-Q095",
+   "ch": 2,
+   "topic": "2.5",
+   "no": 95,
+   "label": "Câu 95",
+   "level": null,
+   "stem": "CTT statistics và IRT statistics dùng lưu thông tin gì?",
+   "opts": [
+    "Thống kê/chỉ số phân tích câu hỏi theo CTT và IRT",
+    "Tên phần mềm soạn thảo",
+    "Tài khoản người học",
+    "Danh sách phòng học"
+   ],
+   "key": "A",
+   "src": "proposed",
+   "exp": null,
+   "basis": {
+    "lv": "T",
+    "refs": [
+     "C2-E09"
+    ],
+    "note": "TL9 liệt kê “thống kê CTT/IRT”."
+   }
+  },
+  {
+   "id": "C2-Q096",
+   "ch": 2,
+   "topic": "2.5",
+   "no": 96,
+   "label": "Câu 96",
+   "level": null,
+   "stem": "Angoff ratings trong thông tin quản lý câu hỏi là gì?",
+   "opts": [
+    "Lịch sử đăng nhập",
+    "Các đánh giá theo phương pháp Angoff",
+    "Danh sách đáp án người học",
+    "Mã lớp học"
+   ],
+   "key": "B",
+   "src": "proposed",
+   "exp": null,
+   "basis": {
+    "lv": "T",
+    "refs": [
+     "C2-E09"
+    ],
+    "note": "TL9 liệt kê “Angoff ratings” trong siêu dữ liệu câu hỏi."
+   }
+  },
+  {
+   "id": "C2-Q097",
+   "ch": 2,
+   "topic": "2.5",
+   "no": 97,
+   "label": "Câu 97",
+   "level": null,
+   "stem": "Item format cho biết thông tin nào?",
+   "opts": [
+    "Người học thuộc lớp nào",
+    "Ngày thi chính thức",
+    "Định dạng/loại hình câu hỏi",
+    "Điểm tổng kết"
+   ],
+   "key": "C",
+   "src": "proposed",
+   "exp": null,
+   "basis": {
+    "lv": "T",
+    "refs": [
+     "C2-E09"
+    ],
+    "note": "TL9 liệt kê “định dạng”."
+   }
+  },
+  {
+   "id": "C2-Q098",
+   "ch": 2,
+   "topic": "2.5",
+   "no": 98,
+   "label": "Câu 98",
+   "level": null,
+   "stem": "User-defined fields có ý nghĩa gì?",
+   "opts": [
+    "Trường dữ liệu do người dùng định nghĩa để bổ sung thông tin quản lý",
+    "Trường bắt buộc giống nhau mọi hệ thống",
+    "Đáp án tự động bị ẩn",
+    "Câu hỏi đã xóa"
+   ],
+   "key": "A",
+   "src": "proposed",
+   "exp": null,
+   "basis": {
+    "lv": "T",
+    "refs": [
+     "C2-E09"
+    ],
+    "note": "TL9 liệt kê “trường tùy chỉnh”."
+   }
+  },
+  {
+   "id": "C2-Q099",
+   "ch": 2,
+   "topic": "2.5",
+   "no": 99,
+   "label": "Câu 99",
+   "level": null,
+   "stem": "Nền tảng quản lý ngân hàng câu hỏi nên hỗ trợ chức năng nào?",
+   "opts": [
+    "Chỉ lưu tệp ảnh",
+    "Lưu trữ, phân loại, tìm kiếm, quản lý và tạo đề",
+    "Chỉ hiển thị điểm tổng kết",
+    "Chỉ gửi lịch học"
+   ],
+   "key": "B",
+   "src": "proposed",
+   "exp": null,
+   "basis": {
+    "lv": "T",
+    "refs": [
+     "C2-E10"
+    ],
+    "note": "TL10: lưu trữ, phân loại/mã hóa, tìm kiếm/lọc, quản lý, tạo đề."
+   }
+  },
+  {
+   "id": "C2-Q100",
+   "ch": 2,
+   "topic": "2.5",
+   "no": 100,
+   "label": "Câu 100",
+   "level": null,
+   "stem": "Nguyên tắc nào cần được bảo đảm khi quản lý ngân hàng bằng công nghệ?",
+   "opts": [
+    "Mọi người có toàn quyền sửa",
+    "Không lưu lịch sử chỉnh sửa",
+    "Phân quyền phù hợp, bảo đảm dữ liệu và duy trì thông tin quản lý",
+    "Không cần sao lưu"
+   ],
+   "key": "C",
+   "src": "proposed",
+   "exp": null,
+   "basis": {
+    "lv": "T",
+    "refs": [
+     "C2-E10"
+    ],
+    "note": "TL10 nêu phân quyền, cập nhật và sao lưu, quản lý trạng thái/lịch sử."
+   }
+  },
+  {
+   "id": "C2-BS01",
+   "ch": 2,
+   "topic": "2.4",
+   "no": 1,
+   "label": "Câu 2.4-BS1",
+   "level": null,
+   "stem": "Trong một câu hỏi có 80 sinh viên làm bài, 52 sinh viên trả lời đúng. Chỉ số độ khó p_i bằng bao nhiêu?",
+   "opts": [
+    "0,55",
+    "0,65",
+    "0,75",
+    "0,80"
+   ],
+   "calc": 1,
+   "key": "B",
+   "src": "doc",
+   "exp": "p_i = số người trả lời đúng/N = 52/80 = 0,65. Theo cách diễn giải trong tài liệu, p_i càng cao thì câu hỏi càng dễ đối với nhóm làm bài."
+  },
+  {
+   "id": "C2-BS02",
+   "ch": 2,
+   "topic": "2.4",
+   "no": 2,
+   "label": "Câu 2.4-BS2",
+   "level": null,
+   "stem": "Một câu hỏi có p_i = 0,72. Tỷ lệ trả lời sai q_i bằng bao nhiêu?",
+   "opts": [
+    "0,18",
+    "0,22",
+    "0,28",
+    "0,72"
+   ],
+   "calc": 1,
+   "key": "C",
+   "src": "doc",
+   "exp": "q_i = 1 − p_i = 1 − 0,72 = 0,28."
+  },
+  {
+   "id": "C2-BS03",
+   "ch": 2,
+   "topic": "2.4",
+   "no": 3,
+   "label": "Câu 2.4-BS3",
+   "level": null,
+   "stem": "Một câu hỏi có 40 người làm, trong đó 10 người trả lời đúng. Độ khó p_i là bao nhiêu?",
+   "opts": [
+    "0,20",
+    "0,25",
+    "0,40",
+    "0,75"
+   ],
+   "calc": 1,
+   "key": "B",
+   "src": "doc",
+   "exp": "p_i = 10/40 = 0,25. Đây là tỷ lệ trả lời đúng trong mẫu."
+  },
+  {
+   "id": "C2-BS04",
+   "ch": 2,
+   "topic": "2.4",
+   "no": 4,
+   "label": "Câu 2.4-BS4",
+   "level": null,
+   "stem": "Với câu hỏi nhị phân có p_i = 0,40, phương sai quần thể p_i(1−p_i) bằng bao nhiêu?",
+   "opts": [
+    "0,16",
+    "0,24",
+    "0,40",
+    "0,60"
+   ],
+   "calc": 1,
+   "key": "B",
+   "src": "doc",
+   "exp": "σ_i² = p_i(1−p_i) = 0,40 × 0,60 = 0,24."
+  },
+  {
+   "id": "C2-BS05",
+   "ch": 2,
+   "topic": "2.4",
+   "no": 5,
+   "label": "Câu 2.4-BS5",
+   "level": null,
+   "stem": "Với câu hỏi nhị phân, p_i = 0,50 và N = 21. Phương sai mẫu không chệch s_i² theo công thức trong tài liệu bằng bao nhiêu?",
+   "opts": [
+    "0,250",
+    "0,2625",
+    "0,500",
+    "0,525"
+   ],
+   "calc": 1,
+   "key": "B",
+   "src": "doc",
+   "exp": "s_i² = [N/(N−1)]p_i(1−p_i) = 21/20 × 0,5 × 0,5 = 0,2625."
+  },
+  {
+   "id": "C2-BS06",
+   "ch": 2,
+   "topic": "2.4",
+   "no": 6,
+   "label": "Câu 2.4-BS6",
+   "level": null,
+   "stem": "Nhóm điểm cao có 18/24 người trả lời đúng; nhóm điểm thấp có 9/24 người trả lời đúng. Độ phân biệt D_i bằng bao nhiêu?",
+   "opts": [
+    "0,25",
+    "0,375",
+    "0,50",
+    "0,75"
+   ],
+   "calc": 1,
+   "key": "B",
+   "src": "doc",
+   "exp": "p_H = 18/24 = 0,75; p_L = 9/24 = 0,375. D_i = 0,75 − 0,375 = 0,375."
+  },
+  {
+   "id": "C2-BS07",
+   "ch": 2,
+   "topic": "2.4",
+   "no": 7,
+   "label": "Câu 2.4-BS7",
+   "level": null,
+   "stem": "Nhóm cao có 14/20 người trả lời đúng, nhóm thấp có 16/20 người trả lời đúng. D_i bằng bao nhiêu?",
+   "opts": [
+    "−0,10",
+    "0,10",
+    "0,30",
+    "0,80"
+   ],
+   "calc": 1,
+   "key": "A",
+   "src": "doc",
+   "exp": "p_H = 14/20 = 0,70; p_L = 16/20 = 0,80. D_i = 0,70 − 0,80 = −0,10. Giá trị âm là dấu hiệu cần rà soát câu hỏi."
+  },
+  {
+   "id": "C2-BS08",
+   "ch": 2,
+   "topic": "2.4",
+   "no": 8,
+   "label": "Câu 2.4-BS8",
+   "level": null,
+   "stem": "Trong một bài thi, phương sai điểm quan sát σ_X² = 25 và phương sai điểm thực σ_T² = 20. Độ tin cậy lý thuyết ρ bằng bao nhiêu?",
+   "opts": [
+    "0,20",
+    "0,50",
+    "0,80",
+    "0,90"
+   ],
+   "calc": 1,
+   "key": "C",
+   "src": "doc",
+   "exp": "ρ = σ_T²/σ_X² = 20/25 = 0,80."
+  },
+  {
+   "id": "C2-BS09",
+   "ch": 2,
+   "topic": "2.4",
+   "no": 9,
+   "label": "Câu 2.4-BS9",
+   "level": null,
+   "stem": "Một bài thi có phương sai điểm quan sát σ_X² = 36 và phương sai sai số σ_E² = 9. Độ tin cậy bằng bao nhiêu?",
+   "opts": [
+    "0,25",
+    "0,50",
+    "0,75",
+    "0,90"
+   ],
+   "calc": 1,
+   "key": "C",
+   "src": "doc",
+   "exp": "ρ = 1 − σ_E²/σ_X² = 1 − 9/36 = 0,75."
+  },
+  {
+   "id": "C2-BS10",
+   "ch": 2,
+   "topic": "2.4",
+   "no": 10,
+   "label": "Câu 2.4-BS10",
+   "level": null,
+   "stem": "Bài thi có 8 câu; tổng phương sai mẫu của các câu là 3,5; phương sai mẫu tổng điểm là 10. Cronbach’s alpha bằng bao nhiêu?",
+   "opts": [
+    "0,643",
+    "0,743",
+    "0,843",
+    "0,943"
+   ],
+   "calc": 1,
+   "key": "B",
+   "src": "doc",
+   "exp": "α = 8/7 × (1−3,5/10) = 8/7×0,65 ≈ 0,743."
+  },
+  {
+   "id": "C2-BS11",
+   "ch": 2,
+   "topic": "2.4",
+   "no": 11,
+   "label": "Câu 2.4-BS11",
+   "level": null,
+   "stem": "Một bài thi gồm 5 câu nhị phân có các p_i lần lượt là 0,6; 0,5; 0,4; 0,7; 0,8. Tổng Σp_iq_i bằng bao nhiêu?",
+   "opts": [
+    "0,90",
+    "1,00",
+    "1,10",
+    "1,20"
+   ],
+   "calc": 1,
+   "key": "C",
+   "src": "doc",
+   "exp": "Σp_iq_i = 0,24+0,25+0,24+0,21+0,16 = 1,10."
+  },
+  {
+   "id": "C2-BS12",
+   "ch": 2,
+   "topic": "2.4",
+   "no": 12,
+   "label": "Câu 2.4-BS12",
+   "level": null,
+   "stem": "Một bài thi có k = 4 câu nhị phân, Σp_iq_i = 0,90 và phương sai tổng điểm theo mẫu số N là v_X = 1,50. KR-20 bằng bao nhiêu?",
+   "opts": [
+    "0,40",
+    "0,53",
+    "0,67",
+    "0,80"
+   ],
+   "calc": 1,
+   "key": "B",
+   "src": "doc",
+   "exp": "KR-20 = 4/3 × [1 − 0,90/1,50] = 4/3 × 0,40 ≈ 0,533."
+  },
+  {
+   "id": "C2-BS13",
+   "ch": 2,
+   "topic": "2.4",
+   "no": 13,
+   "label": "Câu 2.4-BS13",
+   "level": null,
+   "stem": "Độ lệch chuẩn tổng điểm s_X = 12 và độ tin cậy ρ = 0,75. Sai số chuẩn đo lường SEM bằng bao nhiêu?",
+   "opts": [
+    "3",
+    "4",
+    "6",
+    "9"
+   ],
+   "calc": 1,
+   "key": "C",
+   "src": "doc",
+   "exp": "SEM = s_X√(1−ρ) = 12√0,25 = 12×0,5 = 6."
+  },
+  {
+   "id": "C2-BS14",
+   "ch": 2,
+   "topic": "2.4",
+   "no": 14,
+   "label": "Câu 2.4-BS14",
+   "level": null,
+   "stem": "Một bài thi có s_X = 8 và ρ = 0,84. SEM bằng bao nhiêu?",
+   "opts": [
+    "1,6",
+    "2,4",
+    "3,2",
+    "4,0"
+   ],
+   "calc": 1,
+   "key": "C",
+   "src": "doc",
+   "exp": "SEM = 8√(1−0,84) = 8√0,16 = 8×0,4 = 3,2."
+  },
+  {
+   "id": "C2-BS15",
+   "ch": 2,
+   "topic": "2.4",
+   "no": 15,
+   "label": "Câu 2.4-BS15",
+   "level": null,
+   "stem": "Một người học có điểm quan sát X = 72, SEM = 3. Khoảng điểm xấp xỉ 95% theo công thức X ± 1,96SEM là khoảng nào?",
+   "opts": [
+    "[66,12; 77,88]",
+    "[69; 75]",
+    "[63; 81]",
+    "[70,04; 73,96]"
+   ],
+   "calc": 1,
+   "key": "A",
+   "src": "doc",
+   "exp": "1,96×3 = 5,88. Khoảng xấp xỉ = 72 ± 5,88 = [66,12; 77,88]."
+  },
+  {
+   "id": "C2-BS16",
+   "ch": 2,
+   "topic": "2.4",
+   "no": 16,
+   "label": "Câu 2.4-BS16",
+   "level": null,
+   "stem": "Độ tin cậy ban đầu ρ_cũ = 0,60. Nếu tăng độ dài bài thi lên gấp đôi (m = 2), độ tin cậy dự báo theo Spearman–Brown là bao nhiêu?",
+   "opts": [
+    "0,60",
+    "0,667",
+    "0,75",
+    "0,80"
+   ],
+   "calc": 1,
+   "key": "C",
+   "src": "doc",
+   "exp": "ρ_mới = mρ_cũ/[1+(m−1)ρ_cũ] = 2×0,60/[1+0,60] = 1,20/1,60 = 0,75."
+  },
+  {
+   "id": "C2-BS17",
+   "ch": 2,
+   "topic": "2.4",
+   "no": 17,
+   "label": "Câu 2.4-BS17",
+   "level": null,
+   "stem": "Độ tin cậy hiện tại là 0,70. Muốn dự báo đạt 0,85, hệ số tăng độ dài m cần xấp xỉ bao nhiêu?",
+   "opts": [
+    "1,43",
+    "2,00",
+    "2,43",
+    "3,00"
+   ],
+   "calc": 1,
+   "key": "C",
+   "src": "doc",
+   "exp": "m = ρ_mới(1−ρ_cũ)/[ρ_cũ(1−ρ_mới)] = 0,85×0,30/[0,70×0,15] = 0,255/0,105 ≈ 2,43."
+  },
+  {
+   "id": "C2-BS18",
+   "ch": 2,
+   "topic": "2.4",
+   "no": 18,
+   "label": "Câu 2.4-BS18",
+   "level": null,
+   "stem": "Một bài thi có 10 câu. Tổng phương sai mẫu của các câu là 2,00; phương sai mẫu tổng điểm là 6,25. Cronbach’s alpha xấp xỉ bằng bao nhiêu?",
+   "opts": [
+    "0,656",
+    "0,756",
+    "0,856",
+    "0,956"
+   ],
+   "calc": 1,
+   "key": "B",
+   "src": "doc",
+   "exp": "α = 10/9 × (1−2/6,25) = 10/9 × 0,68 ≈ 0,756. Đây cũng là ví dụ tính trong tài liệu bài giảng."
+  },
+  {
+   "id": "C2-BS19",
+   "ch": 2,
+   "topic": "2.4",
+   "no": 19,
+   "label": "Câu 2.4-BS19",
+   "level": null,
+   "stem": "Một câu hỏi có 60/100 người trả lời đúng. Nếu giữ nguyên số người làm bài nhưng số người trả lời đúng tăng lên 75, p_i mới là bao nhiêu và câu hỏi thay đổi theo hướng nào?",
+   "opts": [
+    "0,60; khó hơn",
+    "0,75; dễ hơn đối với nhóm này",
+    "0,75; khó hơn đối với nhóm này",
+    "0,15; dễ hơn"
+   ],
+   "calc": 1,
+   "key": "B",
+   "src": "doc",
+   "exp": "p_i mới = 75/100 = 0,75. Tỷ lệ trả lời đúng tăng nên câu hỏi dễ hơn đối với nhóm khảo sát này."
+  },
+  {
+   "id": "C2-BS20",
+   "ch": 2,
+   "topic": "2.4",
+   "no": 20,
+   "label": "Câu 2.4-BS20",
+   "level": null,
+   "stem": "Nhóm cao có tỷ lệ trả lời đúng 0,85; nhóm thấp có tỷ lệ trả lời đúng 0,35. Nếu D_i = p_H − p_L, kết quả và diễn giải nào đúng?",
+   "opts": [
+    "D_i = 0,50; nhóm cao trả lời đúng nhiều hơn",
+    "D_i = −0,50; nhóm thấp trả lời đúng nhiều hơn",
+    "D_i = 1,20; câu hỏi phân biệt rất tốt",
+    "D_i = 0,35; hai nhóm tương đương"
+   ],
+   "calc": 1,
+   "key": "A",
+   "src": "doc",
+   "exp": "D_i = 0,85−0,35 = 0,50. D_i dương cho thấy nhóm điểm cao trả lời đúng nhiều hơn nhóm điểm thấp."
+  }
+ ],
+ "essays": [
+  {
+   "id": "C1-E01",
+   "ch": 1,
+   "topic": "1.1",
+   "no": 1,
+   "label": "Câu tự luận 1",
+   "level": "NB",
+   "crit": "I.1.1",
+   "stem": "Trình bày khái niệm đánh giá người học và nêu bốn chức năng cơ bản của kiểm tra đánh giá.",
+   "title": "Khái niệm đánh giá người học và bốn chức năng",
+   "model": [
+    {
+     "p": "Khái niệm: đánh giá người học là quá trình thu thập thông tin định tính và định lượng về người học (kiến thức, kỹ năng, thái độ, động cơ, niềm tin), từ đó đưa ra nhận định, phán xét và quyết định nhằm phục vụ sự phát triển, tiến bộ của người học."
+    },
+    {
+     "p": "Bốn chức năng: (1) Định hướng: xác định mục tiêu, phương hướng dạy học; (2) Tạo động lực: khuyến khích người học cố gắng, tiến bộ; (3) Phân loại, sàng lọc: phân loại, lựa chọn người học dựa trên kết quả; (4) Cải tiến, dự báo: điều chỉnh quá trình dạy học và dự báo sự phát triển."
+    }
+   ],
+   "points": [
+    "Khái niệm: đánh giá người học là quá trình thu thập thông tin định tính và định lượng về người học (kiến thức, kỹ năng, thái độ, động cơ, niềm tin), từ đó đưa ra nhận định, phán xét và quyết định nhằm phục vụ sự phát triển, tiến bộ của người học.",
+    "Bốn chức năng: Định hướng: xác định mục tiêu, phương hướng dạy học",
+    "Bốn chức năng: Tạo động lực: khuyến khích người học cố gắng, tiến bộ",
+    "Bốn chức năng: Phân loại, sàng lọc: phân loại, lựa chọn người học dựa trên kết quả",
+    "Bốn chức năng: Cải tiến, dự báo: điều chỉnh quá trình dạy học và dự báo sự phát triển."
+   ]
+  },
+  {
+   "id": "C1-E02",
+   "ch": 1,
+   "topic": "1.2",
+   "no": 2,
+   "label": "Câu tự luận 2",
+   "level": "TH",
+   "crit": "I.1.2",
+   "stem": "Phân biệt Testing, Measurement, Assessment và Evaluation. Lấy một ví dụ xuyên suốt cho cả bốn thuật ngữ.",
+   "title": "Phân biệt Testing, Measurement, Assessment, Evaluation",
+   "model": [
+    {
+     "tbl": [
+      [
+       "Thuật ngữ",
+       "Bản chất",
+       "Kết quả"
+      ],
+      [
+       "Testing",
+       "Dùng kỹ thuật, công cụ có hệ thống, kiểm soát chặt để thu thập thông tin",
+       "Thông tin từ bài kiểm tra"
+      ],
+      [
+       "Measurement",
+       "Lượng hóa, gán giá trị số theo quy tắc; tự nó không nhận định giá trị",
+       "Số liệu, điểm số"
+      ],
+      [
+       "Assessment",
+       "Thu thập và diễn giải ý nghĩa thông tin (định tính, định lượng); phạm vi rộng nhất, dùng trắc nghiệm hoặc không",
+       "Thông tin đã phân tích"
+      ],
+      [
+       "Evaluation",
+       "Nhận định mang tính giá trị dựa trên kết quả đo lường, kiểm tra đánh giá",
+       "Kết luận, quyết định"
+      ]
+     ]
+    },
+    {
+     "p": "Quan hệ: Testing thuộc Measurement, Measurement thuộc Assessment; kết quả Assessment là cơ sở cho Evaluation."
+    },
+    {
+     "p": "Ví dụ xuyên suốt: giáo viên cho làm bài tiếng Anh 20 câu (Testing); học sinh đúng 15/20 (Measurement); phát hiện 5 câu sai đều về thì hiện tại hoàn thành (Assessment); kết luận học sinh chưa đạt yêu cầu về kiến thức này và cần bổ sung (Evaluation)."
+    }
+   ],
+   "points": [
+    "Testing: Bản chất – Dùng kỹ thuật, công cụ có hệ thống, kiểm soát chặt để thu thập thông tin; Kết quả – Thông tin từ bài kiểm tra",
+    "Measurement: Bản chất – Lượng hóa, gán giá trị số theo quy tắc; tự nó không nhận định giá trị; Kết quả – Số liệu, điểm số",
+    "Assessment: Bản chất – Thu thập và diễn giải ý nghĩa thông tin (định tính, định lượng); phạm vi rộng nhất, dùng trắc nghiệm hoặc không; Kết quả – Thông tin đã phân tích",
+    "Evaluation: Bản chất – Nhận định mang tính giá trị dựa trên kết quả đo lường, kiểm tra đánh giá; Kết quả – Kết luận, quyết định",
+    "Quan hệ: Testing thuộc Measurement, Measurement thuộc Assessment; kết quả Assessment là cơ sở cho Evaluation.",
+    "Ví dụ xuyên suốt: giáo viên cho làm bài tiếng Anh 20 câu (Testing); học sinh đúng 15/20 (Measurement); phát hiện 5 câu sai đều về thì hiện tại hoàn thành (Assessment); kết luận học sinh chưa đạt yêu cầu về kiến thức này và cần bổ sung (Evaluation)."
+   ]
+  },
+  {
+   "id": "C1-E03",
+   "ch": 1,
+   "topic": "1.4",
+   "no": 3,
+   "label": "Câu tự luận 3",
+   "level": "TH",
+   "crit": "I.1.1",
+   "stem": "Phân biệt ba mục đích đánh giá: Assessment OF Learning, FOR Learning và AS Learning. Nêu hình thức tiêu biểu của từng mục đích.",
+   "title": "Ba mục đích đánh giá",
+   "model": [
+    {
+     "tbl": [
+      [
+       "Mục đích",
+       "Bản chất",
+       "Hình thức tiêu biểu"
+      ],
+      [
+       "Assessment OF Learning",
+       "Xác định thành tích, mức độ đạt được (nhận định định tính hoặc điểm số)",
+       "Đánh giá tổng kết"
+      ],
+      [
+       "Assessment FOR Learning",
+       "Thu thập, lý giải thông tin để phản hồi và cải thiện dạy học",
+       "Đánh giá chẩn đoán, đánh giá quá trình"
+      ],
+      [
+       "Assessment AS Learning",
+       "Dùng đánh giá để rèn luyện, tự chiếm lĩnh kiến thức, tự điều chỉnh",
+       "Tự đánh giá, đánh giá đồng cấp"
+      ]
+     ]
+    },
+    {
+     "p": "Ví dụ nhanh: thi cuối kỳ (OF); phiếu hỏi nhanh cuối tiết để điều chỉnh bài giảng (FOR); học sinh chấm chéo bằng rubric rồi tự sửa (AS)."
+    }
+   ],
+   "points": [
+    "Assessment OF Learning: Bản chất – Xác định thành tích, mức độ đạt được (nhận định định tính hoặc điểm số); Hình thức tiêu biểu – Đánh giá tổng kết",
+    "Assessment FOR Learning: Bản chất – Thu thập, lý giải thông tin để phản hồi và cải thiện dạy học; Hình thức tiêu biểu – Đánh giá chẩn đoán, đánh giá quá trình",
+    "Assessment AS Learning: Bản chất – Dùng đánh giá để rèn luyện, tự chiếm lĩnh kiến thức, tự điều chỉnh; Hình thức tiêu biểu – Tự đánh giá, đánh giá đồng cấp",
+    "Ví dụ nhanh: thi cuối kỳ (OF); phiếu hỏi nhanh cuối tiết để điều chỉnh bài giảng (FOR); học sinh chấm chéo bằng rubric rồi tự sửa (AS)."
+   ]
+  },
+  {
+   "id": "C1-E04",
+   "ch": 1,
+   "topic": "1.4",
+   "no": 4,
+   "label": "Câu tự luận 4",
+   "level": "TH",
+   "crit": "I.1.1",
+   "stem": "So sánh đánh giá quá trình và đánh giá tổng kết theo ít nhất bốn tiêu chí, đồng thời nêu điểm chung của hai loại hình.",
+   "title": "So sánh đánh giá quá trình và tổng kết",
+   "model": [
+    {
+     "tbl": [
+      [
+       "Tiêu chí",
+       "Đánh giá quá trình",
+       "Đánh giá tổng kết"
+      ],
+      [
+       "Thời điểm",
+       "Xuyên suốt quá trình dạy học",
+       "Định kỳ, thường sau một giai đoạn"
+      ],
+      [
+       "Trọng tâm",
+       "Quá trình học tập",
+       "Kết quả học tập"
+      ],
+      [
+       "Mục đích",
+       "Vì hoạt động học tập",
+       "Đo lường, kiểm tra kết quả"
+      ],
+      [
+       "Quan hệ với dạy học",
+       "Bộ phận cấu thành dạy học",
+       "Có thể tách biệt sau dạy học"
+      ],
+      [
+       "Đặc điểm",
+       "Thường xuyên điều chỉnh",
+       "Cách thức đo thường xác định trước"
+      ],
+      [
+       "Vai trò",
+       "Giáo viên và người học cùng tham gia",
+       "Giáo viên kiểm tra, học sinh được kiểm tra"
+      ]
+     ]
+    },
+    {
+     "p": "Điểm chung: đều là loại hình đánh giá, cung cấp phản hồi và có thể hỗ trợ điều chỉnh kế hoạch dạy học. Cần xét mục đích sử dụng kết quả, không chỉ thời điểm tổ chức."
+    }
+   ],
+   "points": [
+    "Thời điểm: Đánh giá quá trình – Xuyên suốt quá trình dạy học; Đánh giá tổng kết – Định kỳ, thường sau một giai đoạn",
+    "Trọng tâm: Đánh giá quá trình – Quá trình học tập; Đánh giá tổng kết – Kết quả học tập",
+    "Mục đích: Đánh giá quá trình – Vì hoạt động học tập; Đánh giá tổng kết – Đo lường, kiểm tra kết quả",
+    "Quan hệ với dạy học: Đánh giá quá trình – Bộ phận cấu thành dạy học; Đánh giá tổng kết – Có thể tách biệt sau dạy học",
+    "Đặc điểm: Đánh giá quá trình – Thường xuyên điều chỉnh; Đánh giá tổng kết – Cách thức đo thường xác định trước",
+    "Vai trò: Đánh giá quá trình – Giáo viên và người học cùng tham gia; Đánh giá tổng kết – Giáo viên kiểm tra, học sinh được kiểm tra",
+    "Điểm chung: đều là loại hình đánh giá, cung cấp phản hồi và có thể hỗ trợ điều chỉnh kế hoạch dạy học. Cần xét mục đích sử dụng kết quả, không chỉ thời điểm tổ chức."
+   ]
+  },
+  {
+   "id": "C1-E05",
+   "ch": 1,
+   "topic": "1.3",
+   "no": 5,
+   "label": "Câu tự luận 5",
+   "level": "TH",
+   "crit": "I.1.2",
+   "stem": "Trình bày bốn loại thang đo trong giáo dục, cho ví dụ và nêu loại thống kê phù hợp với từng thang đo.",
+   "title": "Bốn thang đo",
+   "model": [
+    {
+     "tbl": [
+      [
+       "Thang đo",
+       "Đặc điểm – ví dụ",
+       "Thống kê phù hợp"
+      ],
+      [
+       "Định danh",
+       "Chỉ phân loại, không có thứ tự; ví dụ mã sinh viên",
+       "Tần suất, số trội"
+      ],
+      [
+       "Định hạng",
+       "Có thứ tự hơn kém; ví dụ giỏi, khá, trung bình",
+       "Tần suất, số trội, trung vị, tứ phân vị"
+      ],
+      [
+       "Định khoảng",
+       "Khoảng cách có ý nghĩa, không có 0 tuyệt đối; ví dụ nhiệt độ Celsius",
+       "Trung bình, trung vị, độ lệch chuẩn"
+      ],
+      [
+       "Tỷ lệ",
+       "Có khoảng cách có ý nghĩa và 0 tuyệt đối; ví dụ chiều cao, thời gian học",
+       "Các thống kê trên và so sánh tỷ lệ"
+      ]
+     ]
+    },
+    {
+     "p": "Ý nghĩa: chọn đúng thang đo giúp chọn đúng phương pháp thống kê (ví dụ không tính trung bình cho xếp loại học lực)."
+    }
+   ],
+   "points": [
+    "Định danh: Đặc điểm – ví dụ – Chỉ phân loại, không có thứ tự; ví dụ mã sinh viên; Thống kê phù hợp – Tần suất, số trội",
+    "Định hạng: Đặc điểm – ví dụ – Có thứ tự hơn kém; ví dụ giỏi, khá, trung bình; Thống kê phù hợp – Tần suất, số trội, trung vị, tứ phân vị",
+    "Định khoảng: Đặc điểm – ví dụ – Khoảng cách có ý nghĩa, không có 0 tuyệt đối; ví dụ nhiệt độ Celsius; Thống kê phù hợp – Trung bình, trung vị, độ lệch chuẩn",
+    "Tỷ lệ: Đặc điểm – ví dụ – Có khoảng cách có ý nghĩa và 0 tuyệt đối; ví dụ chiều cao, thời gian học; Thống kê phù hợp – Các thống kê trên và so sánh tỷ lệ",
+    "Ý nghĩa: chọn đúng thang đo giúp chọn đúng phương pháp thống kê (ví dụ không tính trung bình cho xếp loại học lực)."
+   ]
+  },
+  {
+   "id": "C1-E06",
+   "ch": 1,
+   "topic": "1.6",
+   "no": 6,
+   "label": "Câu tự luận 6",
+   "level": "TH",
+   "crit": "I.1.3",
+   "stem": "Trình bày độ tin cậy: khái niệm, các hình thức xác định, các yếu tố ảnh hưởng và phương pháp nâng cao.",
+   "title": "Độ tin cậy",
+   "model": [
+    {
+     "p": "Khái niệm: mức độ nhất quán, ổn định của kết quả trong điều kiện đo tương đương, hạn chế phụ thuộc người thực hiện, thời gian, địa điểm."
+    },
+    {
+     "p": "Hình thức xác định: kiểm tra lại (hệ số ổn định); kiểm tra song song (hệ số tương đương, hai đề cùng bản đặc tả); kiểm tra thay thế (tương đương giữa những người đo, ví dụ hai giảng viên cùng chấm); độ tin cậy nội tại (nhất quán giữa các câu hỏi/phần của bài)."
+    },
+    {
+     "p": "Yếu tố ảnh hưởng: may rủi, đoán đáp án; độ dài bài kiểm tra; chất lượng câu hỏi (độ khó, độ phân biệt); chỉ dẫn không rõ; thiếu thống nhất giữa người chấm; điều kiện tổ chức và sai số."
+    },
+    {
+     "p": "Nâng cao: hạn chế câu hỏi quá ít lựa chọn; độ dài phù hợp; bảo đảm độ khó và độ phân biệt; chỉ dẫn rõ ràng; chuẩn hóa điều kiện tổ chức, xây dựng hướng dẫn chấm và tiêu chí thống nhất."
+    }
+   ],
+   "points": [
+    "Khái niệm: mức độ nhất quán, ổn định của kết quả trong điều kiện đo tương đương, hạn chế phụ thuộc người thực hiện, thời gian, địa điểm.",
+    "Hình thức xác định: kiểm tra lại (hệ số ổn định); kiểm tra song song (hệ số tương đương, hai đề cùng bản đặc tả); kiểm tra thay thế (tương đương giữa những người đo, ví dụ hai giảng viên cùng chấm); độ tin cậy nội tại (nhất quán giữa các câu hỏi/phần của bài).",
+    "Yếu tố ảnh hưởng: may rủi, đoán đáp án; độ dài bài kiểm tra; chất lượng câu hỏi (độ khó, độ phân biệt); chỉ dẫn không rõ; thiếu thống nhất giữa người chấm; điều kiện tổ chức và sai số.",
+    "Nâng cao: hạn chế câu hỏi quá ít lựa chọn; độ dài phù hợp; bảo đảm độ khó và độ phân biệt; chỉ dẫn rõ ràng; chuẩn hóa điều kiện tổ chức, xây dựng hướng dẫn chấm và tiêu chí thống nhất."
+   ]
+  },
+  {
+   "id": "C1-E07",
+   "ch": 1,
+   "topic": "1.7",
+   "no": 7,
+   "label": "Câu tự luận 7",
+   "level": "TH",
+   "crit": "I.1.3",
+   "stem": "Trình bày độ giá trị: khái niệm, các loại độ giá trị, các yếu tố ảnh hưởng và phương pháp nâng cao.",
+   "title": "Độ giá trị",
+   "model": [
+    {
+     "p": "Khái niệm: mức độ hoạt động đánh giá đo lường và diễn giải chính xác nội dung/năng lực cần đánh giá, phù hợp mục đích sử dụng kết quả; câu hỏi cốt lõi: có đo đúng cái cần đo và dùng kết quả đúng mục đích không?"
+    },
+    {
+     "p": "Các loại: bề mặt (có vẻ đo đúng nội dung); nội dung (tỷ lệ, trọng số, độ bao phủ, ý kiến chuyên gia); cấu trúc (tính hội tụ và phân biệt); tiêu chí (tên có trong slide, tài liệu chưa diễn giải chi tiết)."
+    },
+    {
+     "p": "Yếu tố ảnh hưởng: mục tiêu không rõ; nội dung không bám chuẩn đầu ra, độ bao phủ không phù hợp; hình thức không phù hợp năng lực cần đo; diễn giải, sử dụng kết quả sai mục đích."
+    },
+    {
+     "p": "Nâng cao: xác định rõ mục tiêu; nội dung bám chuẩn đầu ra với bao phủ và trọng số phù hợp; chọn công cụ, hình thức phù hợp; xây dựng tiêu chí rõ ràng; xem xét ý kiến chuyên gia."
+    }
+   ],
+   "points": [
+    "Khái niệm: mức độ hoạt động đánh giá đo lường và diễn giải chính xác nội dung/năng lực cần đánh giá, phù hợp mục đích sử dụng kết quả; câu hỏi cốt lõi: có đo đúng cái cần đo và dùng kết quả đúng mục đích không?",
+    "Các loại: bề mặt (có vẻ đo đúng nội dung); nội dung (tỷ lệ, trọng số, độ bao phủ, ý kiến chuyên gia); cấu trúc (tính hội tụ và phân biệt); tiêu chí (tên có trong slide, tài liệu chưa diễn giải chi tiết).",
+    "Yếu tố ảnh hưởng: mục tiêu không rõ; nội dung không bám chuẩn đầu ra, độ bao phủ không phù hợp; hình thức không phù hợp năng lực cần đo; diễn giải, sử dụng kết quả sai mục đích.",
+    "Nâng cao: xác định rõ mục tiêu; nội dung bám chuẩn đầu ra với bao phủ và trọng số phù hợp; chọn công cụ, hình thức phù hợp; xây dựng tiêu chí rõ ràng; xem xét ý kiến chuyên gia."
+   ]
+  },
+  {
+   "id": "C1-E08",
+   "ch": 1,
+   "topic": "1.7",
+   "no": 8,
+   "label": "Câu tự luận 8",
+   "level": "VD",
+   "crit": "I.1.3",
+   "stem": "Phân tích mối quan hệ giữa độ tin cậy và độ giá trị. Vì sao một công cụ có độ tin cậy cao chưa chắc có độ giá trị cao? Minh họa bằng ví dụ đánh giá năng lực nói tiếng Anh.",
+   "title": "Mối quan hệ giữa độ tin cậy và độ giá trị",
+   "model": [
+    {
+     "p": "Khác nhau: độ tin cậy hỏi “đo có ổn định không?” (nhất quán, hạn chế sai số); độ giá trị hỏi “đo có đúng mục tiêu không?” (đo và diễn giải đúng năng lực)."
+    },
+    {
+     "p": "Quan hệ: độ tin cậy là điều kiện cần nhưng chưa đủ cho độ giá trị. Công cụ có thể cho kết quả nhất quán nhưng đo sai nội dung."
+    },
+    {
+     "p": "Ví dụ: đánh giá năng lực nói bằng trắc nghiệm từ vựng, ngữ pháp: điểm ổn định qua các lần (tin cậy cao) nhưng không phản ánh đầy đủ năng lực nói (giá trị thấp)."
+    },
+    {
+     "p": "Giải pháp: tổ chức thực hành nói; dùng rubric gồm phát âm, độ trôi chảy, từ vựng, ngữ pháp, khả năng diễn đạt; thống nhất cách chấm giữa các người đánh giá (để vừa giá trị vừa tin cậy)."
+    }
+   ],
+   "points": [
+    "Khác nhau: độ tin cậy hỏi “đo có ổn định không?” (nhất quán, hạn chế sai số); độ giá trị hỏi “đo có đúng mục tiêu không?” (đo và diễn giải đúng năng lực).",
+    "Quan hệ: độ tin cậy là điều kiện cần nhưng chưa đủ cho độ giá trị. Công cụ có thể cho kết quả nhất quán nhưng đo sai nội dung.",
+    "Ví dụ: đánh giá năng lực nói bằng trắc nghiệm từ vựng, ngữ pháp: điểm ổn định qua các lần (tin cậy cao) nhưng không phản ánh đầy đủ năng lực nói (giá trị thấp).",
+    "Giải pháp: tổ chức thực hành nói; dùng rubric gồm phát âm, độ trôi chảy, từ vựng, ngữ pháp, khả năng diễn đạt; thống nhất cách chấm giữa các người đánh giá (để vừa giá trị vừa tin cậy)."
+   ]
+  },
+  {
+   "id": "C1-E09",
+   "ch": 1,
+   "topic": "1.4",
+   "no": 9,
+   "label": "Câu tự luận 9",
+   "level": "VD",
+   "crit": "I.2.1",
+   "stem": "Một giáo viên có hai nhu cầu: (a) cuối mỗi tuần muốn biết học sinh chưa hiểu nội dung nào để điều chỉnh bài giảng tuần sau; (b) cuối học kỳ cần xếp loại học lực. Hãy xác định mục đích và loại hình đánh giá phù hợp cho từng nhu cầu, giải thích và gợi ý một công cụ công nghệ cho mỗi nhu cầu.",
+   "title": "Mục đích và loại hình đánh giá theo tình huống",
+   "model": [
+    {
+     "p": "(a) Cuối tuần, muốn biết chưa hiểu gì để điều chỉnh bài giảng: mục đích Assessment FOR Learning; loại hình đánh giá quá trình (có thể kèm chẩn đoán). Lý do: thu thập thông tin để phản hồi và cải thiện dạy học. Công cụ gợi ý: bài quiz ngắn/biểu mẫu trực tuyến có phản hồi tức thời, cho phép xem tỷ lệ sai theo từng nội dung."
+    },
+    {
+     "p": "(b) Cuối học kỳ xếp loại: mục đích Assessment OF Learning; loại hình đánh giá tổng kết. Lý do: xác định mức độ đạt được sau một giai đoạn. Công cụ gợi ý: bài thi trên hệ thống quản lý học tập có ngân hàng câu hỏi, đối chiếu ma trận đề, kèm hướng dẫn chấm."
+    },
+    {
+     "p": "Lưu ý: cùng một công cụ có thể phục vụ cả hai nhu cầu, nên cần xét mục đích sử dụng kết quả, không chỉ thời điểm hay công cụ."
+    }
+   ],
+   "points": [
+    "(a) Cuối tuần, muốn biết chưa hiểu gì để điều chỉnh bài giảng: mục đích Assessment FOR Learning; loại hình đánh giá quá trình (có thể kèm chẩn đoán). Lý do: thu thập thông tin để phản hồi và cải thiện dạy học. Công cụ gợi ý: bài quiz ngắn/biểu mẫu trực tuyến có phản hồi tức thời, cho phép xem tỷ lệ sai theo từng nội dung.",
+    "(b) Cuối học kỳ xếp loại: mục đích Assessment OF Learning; loại hình đánh giá tổng kết. Lý do: xác định mức độ đạt được sau một giai đoạn. Công cụ gợi ý: bài thi trên hệ thống quản lý học tập có ngân hàng câu hỏi, đối chiếu ma trận đề, kèm hướng dẫn chấm.",
+    "Lưu ý: cùng một công cụ có thể phục vụ cả hai nhu cầu, nên cần xét mục đích sử dụng kết quả, không chỉ thời điểm hay công cụ."
+   ]
+  },
+  {
+   "id": "C1-E10",
+   "ch": 1,
+   "topic": "1.7",
+   "no": 10,
+   "label": "Câu tự luận 10",
+   "level": "VD",
+   "crit": "I.2.2",
+   "stem": "Một đề thi tự luận chỉ có 1 câu hỏi, hướng dẫn chấm không có tiêu chí, hai giáo viên chấm khác nhau nhiều; đề chỉ kiểm tra chương 1 trong khi chuẩn đầu ra gồm 4 chương. Xác định các yếu tố ảnh hưởng đến độ tin cậy và độ giá trị trong tình huống, rồi đề xuất giải pháp.",
+   "title": "Yếu tố ảnh hưởng và giải pháp",
+   "model": [
+    {
+     "tbl": [
+      [
+       "Vấn đề trong tình huống",
+       "Ảnh hưởng đến",
+       "Giải pháp"
+      ],
+      [
+       "Chỉ 1 câu hỏi (bài quá ngắn)",
+       "Độ tin cậy",
+       "Tăng số câu/ý hỏi, đảm bảo độ dài phù hợp"
+      ],
+      [
+       "Không có tiêu chí chấm, hai giáo viên lệch nhiều",
+       "Độ tin cậy (người chấm), tính công bằng",
+       "Xây dựng hướng dẫn chấm và rubric, tập huấn, chấm chéo đối chiếu"
+      ],
+      [
+       "Chỉ kiểm tra chương 1, chuẩn đầu ra 4 chương",
+       "Độ giá trị nội dung (độ bao phủ, trọng số)",
+       "Xây dựng ma trận đề bám chuẩn đầu ra, phân bổ trọng số, xin ý kiến chuyên gia"
+      ]
+     ]
+    },
+    {
+     "p": "Ngoài ra cần chỉ dẫn làm bài rõ ràng và chuẩn hóa điều kiện tổ chức."
+    }
+   ],
+   "points": [
+    "Chỉ 1 câu hỏi (bài quá ngắn): Ảnh hưởng đến – Độ tin cậy; Giải pháp – Tăng số câu/ý hỏi, đảm bảo độ dài phù hợp",
+    "Không có tiêu chí chấm, hai giáo viên lệch nhiều: Ảnh hưởng đến – Độ tin cậy (người chấm), tính công bằng; Giải pháp – Xây dựng hướng dẫn chấm và rubric, tập huấn, chấm chéo đối chiếu",
+    "Chỉ kiểm tra chương 1, chuẩn đầu ra 4 chương: Ảnh hưởng đến – Độ giá trị nội dung (độ bao phủ, trọng số); Giải pháp – Xây dựng ma trận đề bám chuẩn đầu ra, phân bổ trọng số, xin ý kiến chuyên gia",
+    "Ngoài ra cần chỉ dẫn làm bài rõ ràng và chuẩn hóa điều kiện tổ chức."
+   ]
+  },
+  {
+   "id": "C1-E11",
+   "ch": 1,
+   "topic": "1.9",
+   "no": 11,
+   "label": "Câu tự luận 11",
+   "level": "VD",
+   "crit": "I.2.3",
+   "stem": "Lớp 40 học sinh, giáo viên cần đánh giá kỹ năng thuyết trình nhóm; một số học sinh ở vùng có Internet yếu. Hãy lựa chọn công nghệ/hình thức phù hợp, lập luận theo các căn cứ trong nguyên tắc lựa chọn công nghệ và nêu rủi ro cùng cách khắc phục.",
+   "title": "Chọn công nghệ đánh giá kỹ năng thuyết trình nhóm",
+   "model": [
+    {
+     "p": "Đề xuất: học sinh trình bày trực tiếp hoặc nộp video thuyết trình (có phương án tải lên khi mạng yếu), giáo viên và đồng cấp đánh giá bằng rubric (nội dung, cấu trúc, ngôn ngữ cơ thể, trả lời câu hỏi, hợp tác nhóm) trên biểu mẫu/hệ thống quản lý học tập."
+    },
+    {
+     "p": "Lập luận theo căn cứ: Mục tiêu (đo đúng kỹ năng thuyết trình); Độ giá trị (video, rubric là minh chứng phù hợp); Độ tin cậy (rubric thống nhất, nhiều người chấm); Công bằng (cho phép nộp offline/nộp muộn, cơ hội tương đương); Linh hoạt (nộp bất đồng bộ); Phát triển (phản hồi giúp cải thiện); Điều kiện triển khai (công cụ đơn giản, giáo viên dễ dùng)."
+    },
+    {
+     "p": "Rủi ro và khắc phục: mạng yếu (cho tải lên trước/nộp qua bộ nhớ, sắp xếp thiết bị dùng chung ở trường); gian lận (kết hợp hỏi đáp trực tiếp); giảm tương tác (xen kẽ buổi thuyết trình trực tiếp)."
+    }
+   ],
+   "points": [
+    "Đề xuất: học sinh trình bày trực tiếp hoặc nộp video thuyết trình (có phương án tải lên khi mạng yếu), giáo viên và đồng cấp đánh giá bằng rubric (nội dung, cấu trúc, ngôn ngữ cơ thể, trả lời câu hỏi, hợp tác nhóm) trên biểu mẫu/hệ thống quản lý học tập.",
+    "Lập luận theo căn cứ: Mục tiêu (đo đúng kỹ năng thuyết trình); Độ giá trị (video, rubric là minh chứng phù hợp); Độ tin cậy (rubric thống nhất, nhiều người chấm); Công bằng (cho phép nộp offline/nộp muộn, cơ hội tương đương); Linh hoạt (nộp bất đồng bộ); Phát triển (phản hồi giúp cải thiện); Điều kiện triển khai (công cụ đơn giản, giáo viên dễ dùng).",
+    "Rủi ro và khắc phục: mạng yếu (cho tải lên trước/nộp qua bộ nhớ, sắp xếp thiết bị dùng chung ở trường); gian lận (kết hợp hỏi đáp trực tiếp); giảm tương tác (xen kẽ buổi thuyết trình trực tiếp)."
+   ]
+  },
+  {
+   "id": "C1-E12",
+   "ch": 1,
+   "topic": "1.10",
+   "no": 12,
+   "label": "Câu tự luận 12",
+   "level": "VDC",
+   "crit": "I.3.1",
+   "stem": "Trường X chuyển toàn bộ kiểm tra sang phần mềm trắc nghiệm online: điểm nhất quán, phản hồi tức thời; nhưng xuất hiện gian lận, học sinh vùng khó khăn bị thiệt, đề chủ yếu kiểm tra ghi nhớ. Hãy phân tích chất lượng hoạt động đánh giá (độ tin cậy, độ giá trị, công bằng) và đề xuất giải pháp cải tiến.",
+   "title": "Phân tích chất lượng đánh giá ở Trường X",
+   "model": [
+    {
+     "p": "Độ tin cậy: tốt về tính nhất quán do chấm tự động; nhưng gian lận làm sai lệch kết quả, nên độ tin cậy thực chất bị đe dọa."
+    },
+    {
+     "p": "Độ giá trị: thấp vì đề chủ yếu đo ghi nhớ, không bao quát các năng lực theo chuẩn đầu ra; hình thức không phù hợp năng lực cần đo."
+    },
+    {
+     "p": "Công bằng: học sinh vùng khó khăn có điều kiện tiếp cận và sử dụng không đồng đều."
+    },
+    {
+     "p": "Ưu điểm cần giữ: phản hồi tức thời, kết quả nhất quán."
+    },
+    {
+     "p": "Giải pháp: (1) đa dạng hóa hình thức (tự luận, dự án, sản phẩm, rubric) bám chuẩn đầu ra; (2) rà soát ma trận đề, cân đối mức độ nhận thức; (3) hạn chế gian lận bằng thiết kế đề, xáo trộn câu hỏi, giám sát phù hợp, kết hợp đánh giá quá trình; (4) bảo đảm công bằng: phương án thay thế/hỗ trợ thiết bị, tổ chức tại trường; (5) tập huấn giáo viên, dùng dữ liệu phản hồi để điều chỉnh dạy học."
+    }
+   ],
+   "points": [
+    "Độ tin cậy: tốt về tính nhất quán do chấm tự động; nhưng gian lận làm sai lệch kết quả, nên độ tin cậy thực chất bị đe dọa.",
+    "Độ giá trị: thấp vì đề chủ yếu đo ghi nhớ, không bao quát các năng lực theo chuẩn đầu ra; hình thức không phù hợp năng lực cần đo.",
+    "Công bằng: học sinh vùng khó khăn có điều kiện tiếp cận và sử dụng không đồng đều.",
+    "Ưu điểm cần giữ: phản hồi tức thời, kết quả nhất quán.",
+    "Giải pháp: đa dạng hóa hình thức (tự luận, dự án, sản phẩm, rubric) bám chuẩn đầu ra",
+    "Giải pháp: rà soát ma trận đề, cân đối mức độ nhận thức",
+    "Giải pháp: hạn chế gian lận bằng thiết kế đề, xáo trộn câu hỏi, giám sát phù hợp, kết hợp đánh giá quá trình",
+    "Giải pháp: bảo đảm công bằng: phương án thay thế/hỗ trợ thiết bị, tổ chức tại trường",
+    "Giải pháp: tập huấn giáo viên, dùng dữ liệu phản hồi để điều chỉnh dạy học."
+   ]
+  },
+  {
+   "id": "C1-E13",
+   "ch": 1,
+   "topic": "1.9",
+   "no": 13,
+   "label": "Câu tự luận 13",
+   "level": "VDC",
+   "crit": "I.1.4 / I.3.1",
+   "stem": "Bình luận nhận định: “Ứng dụng công nghệ chắc chắn làm đánh giá lớp học tốt hơn.” Anh/chị có đồng ý không? Lập luận dựa trên ưu điểm, hạn chế và nguyên tắc lựa chọn công nghệ.",
+   "title": "Bình luận: “Công nghệ chắc chắn làm đánh giá tốt hơn”",
+   "model": [
+    {
+     "p": "Không đồng ý với từ “chắc chắn”. Công nghệ có nhiều ưu điểm: đa dạng, sát thực; tăng tham gia; linh hoạt thời gian, địa điểm; đánh giá kỹ năng rộng hơn qua mô phỏng; tăng hiệu quả nộp bài, đánh dấu; nhất quán, chính xác; phản hồi tức thời; hỗ trợ điều chỉnh việc học."
+    },
+    {
+     "p": "Nhưng có hạn chế: mất tập trung, giảm tương tác trực tiếp, chi phí và công nghệ lạc hậu, chênh lệch tiếp cận (công bằng), nguy cơ gian lận, và công nghệ không phù hợp có thể làm giảm khả năng đo đúng mục tiêu."
+    },
+    {
+     "p": "Kết luận: công nghệ hỗ trợ tính nhất quán và chính xác nhưng không tự động đảm bảo độ tin cậy và độ giá trị. Đánh giá chỉ tốt hơn khi lựa chọn công nghệ dựa trên mục tiêu, độ giá trị, độ tin cậy, công bằng, linh hoạt, phát triển và điều kiện triển khai."
+    }
+   ],
+   "points": [
+    "Không đồng ý với từ “chắc chắn”. Công nghệ có nhiều ưu điểm: đa dạng, sát thực; tăng tham gia; linh hoạt thời gian, địa điểm; đánh giá kỹ năng rộng hơn qua mô phỏng; tăng hiệu quả nộp bài, đánh dấu; nhất quán, chính xác; phản hồi tức thời; hỗ trợ điều chỉnh việc học.",
+    "Nhưng có hạn chế: mất tập trung, giảm tương tác trực tiếp, chi phí và công nghệ lạc hậu, chênh lệch tiếp cận (công bằng), nguy cơ gian lận, và công nghệ không phù hợp có thể làm giảm khả năng đo đúng mục tiêu.",
+    "Kết luận: công nghệ hỗ trợ tính nhất quán và chính xác nhưng không tự động đảm bảo độ tin cậy và độ giá trị. Đánh giá chỉ tốt hơn khi lựa chọn công nghệ dựa trên mục tiêu, độ giá trị, độ tin cậy, công bằng, linh hoạt, phát triển và điều kiện triển khai."
+   ]
+  },
+  {
+   "id": "C1-E14",
+   "ch": 1,
+   "topic": "1.10",
+   "no": 14,
+   "label": "Câu tự luận 14",
+   "level": "VDC",
+   "crit": "sáng tạo, I.2.3 / I.3.1",
+   "stem": "Chọn một chủ đề học tập tùy ý và thiết kế kế hoạch đánh giá ngắn gồm: mục tiêu/năng lực cần đo; loại hình và mục đích đánh giá (OF/FOR/AS); công cụ công nghệ; biện pháp đảm bảo độ tin cậy và độ giá trị; khung tham chiếu dùng để diễn giải kết quả.",
+   "title": "Kế hoạch đánh giá mẫu (chủ đề: kỹ năng viết đoạn văn nghị luận, Ngữ văn)",
+   "model": [
+    {
+     "tbl": [
+      [
+       "Thành phần",
+       "Nội dung mẫu"
+      ],
+      [
+       "Mục tiêu/năng lực",
+       "Viết đoạn nghị luận có luận điểm, dẫn chứng, lập luận rõ ràng"
+      ],
+      [
+       "Loại hình và mục đích",
+       "Đầu vào (chẩn đoán nhanh) → quá trình/FOR (nháp có phản hồi) → AS (đồng cấp chấm bằng rubric) → tổng kết/OF (bài cuối chủ đề)"
+      ],
+      [
+       "Công cụ công nghệ",
+       "Hệ thống quản lý học tập để nộp bài và nhận phản hồi; biểu mẫu rubric trực tuyến; nhận xét tức thời"
+      ],
+      [
+       "Độ tin cậy",
+       "Rubric thống nhất; hai giáo viên cùng chấm một mẫu; chỉ dẫn rõ; điều kiện nộp chuẩn hóa"
+      ],
+      [
+       "Độ giá trị",
+       "Đề bám chuẩn đầu ra; bài viết (không phải trắc nghiệm) để đo đúng kỹ năng viết; xin ý kiến đồng nghiệp về đề"
+      ],
+      [
+       "Khung tham chiếu",
+       "Tiêu chí (đạt theo rubric) là chính; khung phát triển để ghi nhận tiến bộ giữa bản nháp và bản cuối; hạn chế dùng nhóm chuẩn để xếp hạng"
+      ]
+     ]
+    }
+   ],
+   "points": [
+    "Mục tiêu/năng lực: Viết đoạn nghị luận có luận điểm, dẫn chứng, lập luận rõ ràng",
+    "Loại hình và mục đích: Đầu vào (chẩn đoán nhanh) → quá trình/FOR (nháp có phản hồi) → AS (đồng cấp chấm bằng rubric) → tổng kết/OF (bài cuối chủ đề)",
+    "Công cụ công nghệ: Hệ thống quản lý học tập để nộp bài và nhận phản hồi; biểu mẫu rubric trực tuyến; nhận xét tức thời",
+    "Độ tin cậy: Rubric thống nhất; hai giáo viên cùng chấm một mẫu; chỉ dẫn rõ; điều kiện nộp chuẩn hóa",
+    "Độ giá trị: Đề bám chuẩn đầu ra; bài viết (không phải trắc nghiệm) để đo đúng kỹ năng viết; xin ý kiến đồng nghiệp về đề",
+    "Khung tham chiếu: Tiêu chí (đạt theo rubric) là chính; khung phát triển để ghi nhận tiến bộ giữa bản nháp và bản cuối; hạn chế dùng nhóm chuẩn để xếp hạng"
+   ]
+  },
+  {
+   "id": "C2-E01",
+   "ch": 2,
+   "topic": "2.1",
+   "no": 1,
+   "label": "Câu TL1",
+   "level": null,
+   "stem": "Trình bày khái niệm ngân hàng câu hỏi theo tài liệu; phân tích hai thành phần cấu thành và sự cần thiết xây dựng ngân hàng câu hỏi.",
+   "hint": "Nêu tập hợp câu hỏi được chuẩn hóa; hệ thống lưu trữ, quản lý, tạo đề; phân tích lợi ích về quản lý, khai thác, chất lượng, tính nhất quán và tạo đề.",
+   "model": null,
+   "points": [
+    "Tập hợp câu hỏi được chuẩn hóa",
+    "Hệ thống lưu trữ, quản lý, tạo đề",
+    "Phân tích lợi ích về quản lý, khai thác, chất lượng, tính nhất quán và tạo đề"
+   ]
+  },
+  {
+   "id": "C2-E02",
+   "ch": 2,
+   "topic": "2.2",
+   "no": 2,
+   "label": "Câu TL2",
+   "level": null,
+   "stem": "Trình bày đầy đủ quy trình 7 bước phát triển ngân hàng đề thi theo đúng thứ tự và giải thích mục đích từng bước.",
+   "hint": "Xác định lĩnh vực đánh giá; thiết kế bài thi; tổ chức thử nghiệm; chọn lựa và gán tham số; biên tập vào ngân hàng; tạo đề thi; cập nhật và bổ sung.",
+   "model": null,
+   "points": [
+    "Xác định lĩnh vực đánh giá",
+    "Thiết kế bài thi",
+    "Tổ chức thử nghiệm",
+    "Chọn lựa và gán tham số",
+    "Biên tập vào ngân hàng",
+    "Tạo đề thi",
+    "Cập nhật và bổ sung"
+   ]
+  },
+  {
+   "id": "C2-E03",
+   "ch": 2,
+   "topic": "2.3",
+   "no": 3,
+   "label": "Câu TL3",
+   "level": null,
+   "stem": "Phân tích cấu trúc, đặc điểm, ưu điểm và hạn chế của năm dạng câu hỏi trắc nghiệm.",
+   "hint": "Phân biệt đúng-sai, đa lựa chọn, ghép nối, điền khuyết, trả lời ngắn; nêu cách phản hồi và ưu/nhược điểm phù hợp.",
+   "model": null,
+   "points": [
+    "Đúng-sai",
+    "Đa lựa chọn",
+    "Ghép nối",
+    "Điền khuyết",
+    "Trả lời ngắn",
+    "Nêu cách phản hồi và ưu/nhược điểm phù hợp"
+   ]
+  },
+  {
+   "id": "C2-E04",
+   "ch": 2,
+   "topic": "2.3",
+   "no": 4,
+   "label": "Câu TL4",
+   "level": null,
+   "stem": "Phân tích cấu tạo câu hỏi đa lựa chọn; làm rõ Stem, Options, Key, Distractors và yêu cầu đối với phương án nhiễu.",
+   "hint": "Stem là phần dẫn; Options là nhóm lựa chọn; Key là đáp án đúng; Distractors là phương án sai nhưng hợp lý, phù hợp phần dẫn.",
+   "model": null,
+   "points": [
+    "Stem là phần dẫn",
+    "Options là nhóm lựa chọn",
+    "Key là đáp án đúng",
+    "Distractors là phương án sai nhưng hợp lý, phù hợp phần dẫn"
+   ]
+  },
+  {
+   "id": "C2-E05",
+   "ch": 2,
+   "topic": "2.4",
+   "no": 5,
+   "label": "Câu TL5",
+   "level": null,
+   "stem": "Trình bày mô hình X = T + E của CTT; giải thích X, T, E và các giả định cơ bản.",
+   "hint": "Nêu điểm quan sát, điểm thực, sai số; kỳ vọng sai số bằng 0; điểm thực và sai số không tương quan; giả định bổ sung về quan hệ sai số khi ước lượng độ tin cậy.",
+   "model": null,
+   "points": [
+    "Điểm quan sát, điểm thực, sai số",
+    "Kỳ vọng sai số bằng 0",
+    "Điểm thực và sai số không tương quan",
+    "Giả định bổ sung về quan hệ sai số khi ước lượng độ tin cậy"
+   ]
+  },
+  {
+   "id": "C2-E06",
+   "ch": 2,
+   "topic": "2.4",
+   "no": 6,
+   "label": "Câu TL6",
+   "level": null,
+   "stem": "Phân biệt độ tin cậy và tính giá trị; giải thích vì sao độ tin cậy cao chưa đủ bảo đảm tính giá trị.",
+   "hint": "Độ tin cậy là mức nhất quán/chính xác của điểm số; tính giá trị là bằng chứng/lý luận hỗ trợ diễn giải và sử dụng điểm cho mục đích dự kiến.",
+   "model": null,
+   "points": [
+    "Độ tin cậy là mức nhất quán/chính xác của điểm số",
+    "Tính giá trị là bằng chứng/lý luận hỗ trợ diễn giải và sử dụng điểm cho mục đích dự kiến"
+   ]
+  },
+  {
+   "id": "C2-E07",
+   "ch": 2,
+   "topic": "2.4",
+   "no": 7,
+   "label": "Câu TL7",
+   "level": null,
+   "stem": "Trình bày ý nghĩa, cách tính và diễn giải chỉ số độ khó p_i và độ phân biệt D_i trong CTT.",
+   "hint": "p_i là tỷ lệ trả lời đúng; p cao nghĩa là câu dễ hơn với nhóm; D_i=p_H−p_L; D dương cho thấy nhóm cao trả lời đúng nhiều hơn; D âm cần rà soát.",
+   "model": null,
+   "points": [
+    "p_i là tỷ lệ trả lời đúng",
+    "p cao nghĩa là câu dễ hơn với nhóm",
+    "D_i=p_H−p_L",
+    "D dương cho thấy nhóm cao trả lời đúng nhiều hơn",
+    "D âm cần rà soát"
+   ]
+  },
+  {
+   "id": "C2-E08",
+   "ch": 2,
+   "topic": "2.4",
+   "no": 8,
+   "label": "Câu TL8",
+   "level": null,
+   "stem": "Phân tích mối quan hệ giữa độ khó, độ phân biệt, phương sai câu hỏi và chất lượng câu hỏi; giải thích vì sao không nên quyết định giữ/loại câu hỏi chỉ bằng một ngưỡng máy móc.",
+   "hint": "Nêu phương sai nhị phân p(1-p), lớn nhất khi p=.5; câu quá dễ/khó ít biến thiên; cần xét nội dung, mục đích, mẫu và bằng chứng tổng hợp.",
+   "model": null,
+   "points": [
+    "Phương sai nhị phân p(1-p), lớn nhất khi p=.5",
+    "Câu quá dễ/khó ít biến thiên",
+    "Cần xét nội dung, mục đích, mẫu và bằng chứng tổng hợp"
+   ]
+  },
+  {
+   "id": "C2-E09",
+   "ch": 2,
+   "topic": "2.5",
+   "no": 9,
+   "label": "Câu TL9",
+   "level": null,
+   "stem": "Trình bày các loại siêu dữ liệu cần quản lý cho một câu hỏi trong ngân hàng và ý nghĩa từng nhóm thông tin.",
+   "hint": "Có tác giả, ngày viết, trạng thái, Angoff ratings, đáp án đúng, định dạng, thống kê CTT/IRT, liên kết bản đặc tả, lịch sử câu hỏi, trường tùy chỉnh.",
+   "model": null,
+   "points": [
+    "Tác giả",
+    "Ngày viết",
+    "Trạng thái",
+    "Angoff ratings",
+    "Đáp án đúng",
+    "Định dạng",
+    "Thống kê CTT/IRT",
+    "Liên kết bản đặc tả",
+    "Lịch sử câu hỏi",
+    "Trường tùy chỉnh"
+   ]
+  },
+  {
+   "id": "C2-E10",
+   "ch": 2,
+   "topic": "2.5",
+   "no": 10,
+   "label": "Câu TL10",
+   "level": null,
+   "stem": "Đề xuất cấu trúc chức năng cho nền tảng công nghệ quản lý ngân hàng câu hỏi; giải thích cách hỗ trợ quy trình xây dựng, lưu trữ, khai thác, tạo đề và cập nhật.",
+   "hint": "Nêu lưu trữ, phân loại/mã hóa, tìm kiếm/lọc, quản lý trạng thái/lịch sử, gắn bản đặc tả, thống kê chỉ số, phân quyền, tạo đề, cập nhật và sao lưu.",
+   "model": null,
+   "points": [
+    "Lưu trữ",
+    "Phân loại/mã hóa",
+    "Tìm kiếm/lọc",
+    "Quản lý trạng thái/lịch sử",
+    "Gắn bản đặc tả",
+    "Thống kê chỉ số",
+    "Phân quyền",
+    "Tạo đề",
+    "Cập nhật và sao lưu"
+   ]
+  }
+ ],
+ "tips1": "Gợi ý ôn tập: tập trung vào các điểm hay nhầm lẫn: (1) Measurement không bao gồm nhận định giá trị; (2) Assessment rộng hơn Testing và Measurement; (3) tin cậy cao chưa chắc giá trị cao; (4) công nghệ không tự động bảo đảm độ tin cậy, độ giá trị; (5) phân loại đánh giá theo mục đích sử dụng kết quả chứ không chỉ theo thời điểm.",
+ "focus2": [
+  "Sau khi làm bài, ưu tiên rà soát: khái niệm và thành phần ngân hàng câu hỏi; trình tự 7 bước xây dựng ngân hàng; phân biệt năm dạng câu hỏi; cấu tạo Stem–Options–Key–Distractors; mô hình X=T+E; phân biệt độ tin cậy và tính giá trị; diễn giải p_i, D_i, phương sai p_i(1-p_i); và các trường siêu dữ liệu quản lý câu hỏi.",
+  "Lưu ý: Nội dung được xây dựng từ bản đặc tả và tài liệu bài giảng đã cung cấp. Các câu tự luận là câu luyện tập do biên soạn, không phải câu hỏi trích nguyên văn từ đề thi."
+ ]
+}
